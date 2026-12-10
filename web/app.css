@@ -1,0 +1,161 @@
+/* StudywithEaster – golf green theme.
+   The page background is a dark mown green with stripes; content sits on light "scorecard" cards. */
+:root {
+  --green-900: #0b2414;   /* sidebar */
+  --green-800: #10301c;   /* page background */
+  --green-750: #133a22;   /* page background stripe */
+  --green-700: #1b5e20;   /* headings on cards, table headers */
+  --green-600: #2e7d32;   /* primary buttons, numbers */
+  --green-500: #43a047;
+  --green-100: #e8f5e9;
+  --cream: #fbfcf7;       /* card background */
+  --line: #d6e5d3;        /* card borders */
+  --gold: #f9c74f;        /* flag / highlight */
+  --text: #1c2b20;
+  --text-soft: #5b6f60;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif; font-size: 14px; color: var(--text);
+  background-color: var(--green-800);
+  background-image: repeating-linear-gradient(90deg, var(--green-750) 0 90px, var(--green-800) 90px 180px);
+  background-attachment: fixed;
+}
+h1 { color: var(--green-700); margin: 0 0 4px; font-size: 24px; }
+h3 { color: var(--green-700); margin: 0 0 10px; }
+.muted { color: var(--text-soft); margin: 0 0 16px; }
+input, select, textarea { font: inherit; padding: 8px 10px; border: 1px solid #c5d6c3; border-radius: 6px; background: #fff; width: 100%; color: var(--text); }
+input:focus, select:focus, textarea:focus { outline: 2px solid var(--green-500); outline-offset: 0; border-color: var(--green-500); }
+textarea { resize: vertical; }
+label { display: block; font-weight: 600; margin: 10px 0 4px; }
+button { font: inherit; font-weight: 600; border: 0; border-radius: 6px; padding: 9px 16px; cursor: pointer; background: var(--green-600); color: #fff; transition: background .15s, transform .1s; }
+button:hover { background: var(--green-700); }
+button:active { transform: translateY(1px); }
+button.secondary { background: #e4eee1; color: var(--text); }
+button.secondary:hover { background: #d3e4cf; }
+button.danger { background: #c62828; }
+button.success { background: #1b5e20; }
+button:disabled { opacity: .55; cursor: default; }
+.row { display: flex; gap: 10px; flex-wrap: wrap; align-items: flex-end; margin-top: 12px; }
+.row > div { min-width: 150px; flex: 1; }
+.row > button { flex: 0 0 auto; }
+.card { background: var(--cream); border: 1px solid var(--line); border-radius: 12px; padding: 18px; margin-bottom: 16px; overflow-x: auto; box-shadow: 0 4px 14px rgba(0,0,0,.18); }
+
+/* ---------- login */
+.login { display: flex; min-height: 100vh; flex-wrap: wrap; }
+.brand { flex: 1; min-width: 300px; color: #fff; padding: 60px 48px; position: relative; overflow: hidden;
+  background: radial-gradient(circle at 80% 85%, #2e7d32 0 18%, transparent 18.5%), linear-gradient(160deg, #0b2414, #1b5e20); }
+.brand::after { content: "⛳"; position: absolute; right: 13%; bottom: 14%; font-size: 72px; }
+.tagline { font-size: 17px; margin: 22px 0 0; color: #e3f0e0; }
+.badge { display: inline-block; background: rgba(255,255,255,.16); padding: 6px 12px; border-radius: 20px; margin-top: 18px; }
+.formside { flex: 1; min-width: 300px; display: flex; align-items: center; justify-content: center; padding: 32px; }
+.formside .card { width: 100%; max-width: 380px; }
+
+/* ---------- layout */
+.layout { display: flex; min-height: 100vh; }
+nav { width: 220px; background: var(--green-900); color: #fff; padding: 18px 12px; flex: 0 0 auto; border-right: 1px solid rgba(255,255,255,.06); }
+nav .logo { margin: 0 4px 22px; padding-bottom: 14px; border-bottom: 1px solid rgba(249,199,79,.35); }
+nav button { display: block; width: 100%; text-align: left; background: transparent; margin-bottom: 4px; font-weight: 500; color: #dcebd9; }
+nav button:hover { background: rgba(255,255,255,.08); }
+nav button.active { background: var(--green-600); color: #fff; box-shadow: inset 3px 0 0 var(--gold); }
+main { flex: 1; padding: 24px 28px; min-width: 0; }
+.top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; gap: 10px; flex-wrap: wrap; color: #e3f0e0; }
+/* Page titles sit on the dark green, so they are light. */
+#page > h1 { color: #ffffff; }
+#page > p.muted { color: #b9d4b6; }
+.pill { display: inline-block; padding: 4px 10px; border-radius: 20px; font-size: 12px; background: #fff4e0; color: #b45309; margin-right: 8px; }
+.pill.on { background: var(--green-100); color: var(--green-600); }
+
+/* ---------- messages, tables, numbers */
+.banner { border-radius: 8px; padding: 10px 14px; margin: 12px 0; white-space: pre-wrap; }
+.banner.error { background: #fdecec; color: #c62828; }
+.banner.success { background: var(--green-100); color: var(--green-700); }
+.banner.warning { background: #fff4e0; color: #b45309; }
+.banner.info { background: #e6f2ea; color: var(--green-700); }
+table { border-collapse: collapse; width: 100%; }
+th { background: var(--green-700); color: #fff; text-align: left; padding: 8px 10px; }
+td { padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.stats { display: flex; gap: 16px; flex-wrap: wrap; }
+.stats .card { flex: 1; min-width: 160px; }
+.big { font-size: 30px; font-weight: 700; color: var(--green-600); }
+.bar { height: 10px; background: #e1ebde; border-radius: 5px; overflow: hidden; margin: 4px 0 12px; }
+.bar div { height: 100%; background: linear-gradient(90deg, var(--green-500), var(--green-600)); transition: width .8s; }
+pre { white-space: pre-wrap; font-size: 13px; margin: 0; }
+pre.wide { white-space: pre; overflow-x: auto; }
+.option { display: block; border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; margin: 8px 0; font-weight: 400; cursor: pointer; background: #fff; }
+.option:hover { border-color: var(--green-500); }
+.option input { width: auto; margin-right: 8px; accent-color: var(--green-600); }
+details summary { cursor: pointer; color: var(--green-700); font-weight: 600; }
+@media (max-width: 700px) { .layout { flex-direction: column; } nav { width: 100%; } nav button { display: inline-block; width: auto; } }
+
+/* ---------- AI tutor chat */
+.bubble { white-space: pre-wrap; padding: 10px 14px; border-radius: 12px; margin: 8px 0; max-width: 80%; }
+.bubble.me { margin-left: auto; background: var(--green-600); color: #fff; }
+.bubble.bot { background: #eef4ec; color: #111; }
+
+/* ---------- quiz timer and essays */
+.timer { position: sticky; top: 0; z-index: 5; display: inline-block; padding: 6px 14px; border-radius: 8px; background: var(--green-100); font-weight: 700; margin-bottom: 8px; }
+.timer.urgent { background: #fde2e2; color: #b91c1c; }
+#promptText { white-space: pre-wrap; }
+
+/* ---------- study methods */
+.methods { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; }
+.method { border-top: 4px solid var(--green-500); }
+.method p { font-size: 14px; color: #34493a; min-height: 80px; }
+.clock { font-size: 64px; font-weight: 700; color: var(--green-700); text-align: center; margin: 16px 0 4px; font-variant-numeric: tabular-nums; }
+.clock.break { color: #b7791f; }
+#phase { text-align: center; }
+
+/* ---------- countdowns */
+.countdown { display: flex; justify-content: space-between; align-items: center; border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; margin: 8px 0; background: #fff; }
+.countdown > div { display: flex; gap: 16px; align-items: center; }
+.cdDays { font-size: 22px; font-weight: 700; color: var(--green-600); min-width: 90px; }
+
+/* ---------- "Today's putt" golf animation */
+.golf-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; flex-wrap: wrap; }
+.golf-goal { display: flex; align-items: flex-end; gap: 8px; }
+.golf-goal label { margin: 0 0 4px; font-size: 12px; }
+.golf-goal input { width: 90px; }
+.golf svg { width: 100%; height: auto; display: block; border-radius: 14px; }
+.golf-caption { margin-top: 8px; }
+.golf-bar { margin-top: 6px; }
+.golf-ball { transition: transform 2.2s cubic-bezier(.15, .75, .3, 1); }
+.ball-spin { transition: transform 2.2s cubic-bezier(.15, .75, .3, 1); }
+.golfer .putter { transform-box: view-box; transform-origin: 72px 76px; }
+.golfer.swing .putter { animation: putt .9s ease-in-out; }
+@keyframes putt { 0% { transform: rotate(0); } 40% { transform: rotate(14deg); } 70% { transform: rotate(-12deg); } 100% { transform: rotate(0); } }
+.golf-flag { transform-box: view-box; transform-origin: 549px 52px; animation: wave 2.4s ease-in-out infinite; }
+@keyframes wave { 0%, 100% { transform: skewY(0) scaleX(1); } 50% { transform: skewY(4deg) scaleX(.92); } }
+.golf-cheer { font-size: 16px; font-weight: 700; fill: var(--green-700); opacity: 0; transition: opacity .6s 2.2s; }
+.golf.holed .golf-cheer { opacity: 1; }
+.golf.holed .ball-spin { animation: sink .6s 2.1s forwards; }
+.golf.holed .ball-shadow { animation: fade .3s 2.1s forwards; }
+.golf.holed .golf-flag { animation: celebrate .5s 2.6s 4 alternate; }
+@keyframes sink { to { transform: translate(0, 7px) scale(.25); opacity: 0; } }
+@keyframes fade { to { opacity: 0; } }
+@keyframes celebrate { from { transform: translateY(0); } to { transform: translateY(-14px); } }
+@media (prefers-reduced-motion: reduce) {
+  .golf-ball, .ball-spin { transition: none; }
+  .golf-flag, .golfer.swing .putter, .golf.holed .golf-flag { animation: none; }
+}
+
+/* ---------- "StudywithEaster" wordmark
+   Stacked italic serif lettering with a pin flag, in the style of a classic golf club crest.
+   Uses fonts already on the computer (Baskerville / Big Caslon on Mac, Georgia on Windows). */
+.wordmark {
+  position: relative; display: inline-block; padding-right: 30px;
+  font-family: "Baskerville", "Big Caslon", "Hoefler Text", "Book Antiqua", Georgia, "Times New Roman", serif;
+  font-style: italic; font-weight: 700; line-height: .92; letter-spacing: .2px; color: var(--green-700);
+}
+.wordmark span { display: block; }
+.wordmark .wm-study  { font-size: 1em; }
+.wordmark .wm-with   { font-size: .48em; font-weight: 400; margin: .08em 0 .06em 1.9em; letter-spacing: 1px; }
+.wordmark .wm-easter { font-size: 1em; margin-left: .9em; }
+.wordmark .wm-flag   { position: absolute; right: 0; top: -.1em; width: .5em; height: .85em; color: var(--green-700); }
+/* login: green lettering on a cream crest, like the club badge */
+.crest { display: inline-block; background: var(--cream); padding: 26px 34px 24px 28px; border-radius: 14px;
+  border: 3px double var(--gold); box-shadow: 0 10px 30px rgba(0,0,0,.35); font-size: 58px; }
+/* sidebar: cream lettering on the dark green */
+nav .wordmark { font-size: 30px; color: var(--cream); }
+nav .wordmark .wm-flag { color: var(--cream); }

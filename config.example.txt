@@ -1,0 +1,12 @@
+# StudyBuddy AI configuration
+# 1. Copy this file and rename the copy to config.txt (same folder as pom.xml).
+# 2. Paste your API key after API_KEY=
+# 3. Never commit config.txt to GitHub (it is listed in .gitignore).
+#
+# The app uses the OpenAI-compatible "chat completions" format.
+# Default below is Z.AI (GLM). For ILMU or another provider, replace
+# API_URL and MODEL with the values from that provider's API documentation.
+
+API_KEY=PASTE_YOUR_API_KEY_HERE
+API_URL=https://api.ilmu.ai/v1/chat/completions
+MODEL=ilmu-glm-5.3-flash

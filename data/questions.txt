@@ -1,0 +1,937 @@
+Q001|BM|Peribahasa 'bagai aur dengan tebing' bermaksud...|saling membantu|saling bermusuhan|sombong dan bongkak|malas bekerja|A|EASY|tutor1|MANUAL
+Q002|BM|Pilih sinonim bagi perkataan 'cerdik'.|bodoh|pandai|malas|lambat|B|EASY|tutor1|MANUAL
+Q003|BM|Antonim bagi perkataan 'jujur' ialah...|ikhlas|amanah|curang|setia|C|EASY|tutor1|MANUAL
+Q004|BM|Perkataan 'berlari' dibentuk dengan menggunakan...|awalan|akhiran|apitan|sisipan|A|EASY|tutor1|MANUAL
+Q005|BM|Perkataan 'kebersihan' dibentuk dengan menggunakan...|awalan|akhiran|apitan|sisipan|C|MEDIUM|tutor1|MANUAL
+Q006|BM|Simpulan bahasa 'kaki bangku' bermaksud...|orang yang suka berjalan|orang yang tidak pandai bermain bola|orang yang rajin|tukang kayu|B|MEDIUM|tutor1|MANUAL
+Q007|BM|Pilih ayat yang betul.|Para-para pelajar berkumpul di dewan.|Para pelajar berkumpul di dewan.|Para pelajar-pelajar berkumpul di dewan.|Pelajar-pelajar para berkumpul di dewan.|B|MEDIUM|tutor1|MANUAL
+Q008|BM|Peribahasa 'seperti katak di bawah tempurung' merujuk kepada orang yang...|berpengetahuan luas|berpandangan sempit|suka melompat|rajin bekerja|B|EASY|tutor1|MANUAL
+Q009|BM|Kata ganda 'sayur-mayur' ialah contoh...|gandaan penuh|gandaan separa|gandaan berentak|bukan kata ganda|C|MEDIUM|tutor1|MANUAL
+Q010|BM|Pilih ayat pasif.|Ali menendang bola itu.|Bola itu ditendang oleh Ali.|Ali sedang bermain bola.|Bola itu bulat.|B|EASY|tutor1|MANUAL
+Q011|BM|Perkataan 'bahawa' dalam ayat 'Dia berkata bahawa dia akan datang.' ialah...|kata hubung|kata sendi nama|kata adjektif|kata seru|A|MEDIUM|tutor1|MANUAL
+Q012|BM|Perkataan 'lelaki' ialah gandaan separa bagi kata dasar...|laki|leka|lela|kaki|A|HARD|tutor1|MANUAL
+Q013|BI|Choose the correct sentence.|She has lived here since 2015.|She is living here since 2015.|She lives here since 2015.|She living here since 2015.|A|MEDIUM|tutor1|MANUAL
+Q014|BI|Which word is a synonym of 'enormous'?|tiny|huge|quiet|early|B|EASY|tutor1|MANUAL
+Q015|BI|Choose the passive form of 'The teacher marks the papers.'|The papers are marked by the teacher.|The papers were marked by the teacher.|The papers is marked by the teacher.|The papers marking by the teacher.|A|MEDIUM|tutor1|MANUAL
+Q016|BI|If I ___ you, I would study harder.|was being|were|am|be|B|MEDIUM|tutor1|MANUAL
+Q017|BI|Choose the reported speech for: He said, 'I am tired.'|He said that he was tired.|He said that I am tired.|He said he is tired yesterday.|He says I was tired.|A|MEDIUM|tutor1|MANUAL
+Q018|BI|What is the opposite of 'generous'?|selfish|kind|giving|friendly|A|EASY|tutor1|MANUAL
+Q019|BI|Choose the correct preposition: She is good ___ mathematics.|in|on|at|for|C|EASY|tutor1|MANUAL
+Q020|BI|Which sentence uses the article correctly?|He is a honest man.|She studies at an university.|He is an honest man.|I waited for a hour.|C|MEDIUM|tutor1|MANUAL
+Q021|BI|Which closing is most suitable for an informal email to a friend?|Yours faithfully|Best wishes|To whom it may concern|Yours obediently|B|EASY|tutor1|MANUAL
+Q022|BI|Neither the students nor the teacher ___ ready.|were|are|was|be|C|HARD|tutor1|MANUAL
+Q023|SEJ|Persekutuan Tanah Melayu mencapai kemerdekaan pada...|31 Ogos 1957|16 September 1963|1 Februari 1948|9 Ogos 1965|A|EASY|tutor1|MANUAL
+Q024|SEJ|Malaysia dibentuk pada...|31 Ogos 1957|16 September 1963|1 April 1946|9 Ogos 1965|B|EASY|tutor1|MANUAL
+Q025|SEJ|Siapakah Perdana Menteri pertama Persekutuan Tanah Melayu?|Tunku Abdul Rahman|Tun Abdul Razak|Tun Hussein Onn|Tun Dr. Ismail|A|EASY|tutor1|MANUAL
+Q026|SEJ|Malayan Union diperkenalkan oleh British pada tahun...|1945|1946|1948|1957|B|EASY|tutor1|MANUAL
+Q027|SEJ|Parti yang ditubuhkan pada 11 Mei 1946 untuk menentang Malayan Union ialah...|UMNO|MCA|MIC|PAS|A|MEDIUM|tutor1|MANUAL
+Q028|SEJ|Menurut Perlembagaan Persekutuan, Islam ialah...|agama negeri Melaka sahaja|agama bagi Persekutuan|agama pilihan rakyat|tidak disebut dalam Perlembagaan|B|MEDIUM|tutor1|MANUAL
+Q029|SEJ|Singapura berpisah daripada Malaysia pada...|31 Ogos 1963|16 September 1963|9 Ogos 1965|13 Mei 1969|C|MEDIUM|tutor1|MANUAL
+Q030|SEJ|Rukun Negara diisytiharkan pada tahun...|1957|1963|1969|1970|D|MEDIUM|tutor1|MANUAL
+Q031|SEJ|Prinsip pertama Rukun Negara ialah...|Kepercayaan kepada Tuhan|Kesetiaan kepada Raja dan Negara|Keluhuran Perlembagaan|Kesopanan dan Kesusilaan|A|EASY|tutor1|MANUAL
+Q032|SEJ|Persekutuan Tanah Melayu 1948 menggantikan...|Negeri-negeri Selat|Malayan Union|Negeri-negeri Melayu Bersekutu|Malaysia|B|MEDIUM|tutor1|MANUAL
+Q033|SEJ|Suruhanjaya yang menggubal Perlembagaan Persekutuan Tanah Melayu 1957 diketuai oleh...|Lord Reid|Lord Cobbold|Sir Gerald Templer|Sir Harold MacMichael|A|HARD|tutor1|MANUAL
+Q034|MATH|Solve 2x + 5 = 13.|x = 3|x = 4|x = 9|x = 6.5|B|EASY|tutor1|MANUAL
+Q035|MATH|Simplify 3^4 x 3^2.|3^6|3^8|9^6|3^2|A|EASY|tutor1|MANUAL
+Q036|MATH|What is the gradient of the line joining (1, 2) and (3, 8)?|2|3|4|6|B|EASY|tutor1|MANUAL
+Q037|MATH|Find the median of 3, 7, 9, 4, 6.|6|7|5.8|9|A|EASY|tutor1|MANUAL
+Q038|MATH|A fair die is rolled once. What is the probability of getting an even number?|1/6|1/3|1/2|2/3|C|EASY|tutor1|MANUAL
+Q039|MATH|Convert 13 (base 10) to base 2.|1011|1101|1110|1001|B|MEDIUM|tutor1|MANUAL
+Q040|MATH|Factorise x^2 - 5x + 6.|(x + 2)(x + 3)|(x - 2)(x - 3)|(x - 1)(x - 6)|(x + 1)(x - 6)|B|MEDIUM|tutor1|MANUAL
+Q041|MATH|RM1000 is saved at 4% simple interest per year. What is the interest after 3 years?|RM40|RM120|RM1120|RM124.86|B|MEDIUM|tutor1|MANUAL
+Q042|MATH|The two shorter sides of a right-angled triangle are 6 cm and 8 cm. The hypotenuse is...|10 cm|12 cm|14 cm|48 cm|A|EASY|tutor1|MANUAL
+Q043|MATH|Solve the simultaneous equations x + y = 7 and x - y = 1.|x = 3, y = 4|x = 4, y = 3|x = 5, y = 2|x = 6, y = 1|B|MEDIUM|tutor1|MANUAL
+Q044|MATH|What is the negation of 'All prime numbers are odd'?|Some prime numbers are not odd|No prime numbers are odd|All prime numbers are even|Some prime numbers are odd|A|HARD|tutor1|MANUAL
+Q045|MORAL|Memulangkan dompet yang dijumpai kepada pemiliknya menunjukkan nilai...|kejujuran|keberanian|kesederhanaan|kerajinan|A|EASY|tutor1|MANUAL
+Q046|MORAL|Menghormati ibu bapa ialah nilai dalam hubungan dengan...|keluarga|alam sekitar|negara|masyarakat antarabangsa|A|EASY|tutor1|MANUAL
+Q047|MORAL|Mengitar semula barangan terpakai mencerminkan nilai...|kasih sayang terhadap alam sekitar|kebebasan|ketamakan|kesombongan|A|EASY|tutor1|MANUAL
+Q048|MORAL|Sikap bertolak ansur dalam masyarakat majmuk penting untuk...|mengekalkan perpaduan dan keharmonian|menambah persaingan antara kaum|mengasingkan kaum|membebaskan diri daripada peraturan|A|EASY|tutor1|MANUAL
+Q049|MORAL|Mematuhi undang-undang jalan raya menunjukkan sikap...|bertanggungjawab|mementingkan diri|tamak|sombong|A|EASY|tutor1|MANUAL
+Q050|MORAL|Apakah maksud empati?|Memahami dan merasai perasaan orang lain|Mementingkan diri sendiri|Bersaing dengan orang lain|Mengabaikan masalah orang lain|A|EASY|tutor1|MANUAL
+Q051|MORAL|Rakan anda dibuli di media sosial. Tindakan paling wajar ialah...|Berkongsi hantaran buli itu|Membalas dengan menghina pembuli|Melaporkan kepada guru atau ibu bapa dan menyokong rakan itu|Berdiam diri|C|MEDIUM|tutor1|MANUAL
+Q052|MORAL|Menyertai gotong-royong di kawasan perumahan mencerminkan nilai...|kerjasama|kebebasan|persaingan|kemewahan|A|EASY|tutor1|MANUAL
+Q053|MORAL|Prinsip Rukun Negara yang berkaitan dengan menghormati Yang di-Pertuan Agong ialah...|Kepercayaan kepada Tuhan|Kesetiaan kepada Raja dan Negara|Kedaulatan Undang-undang|Kesopanan dan Kesusilaan|B|MEDIUM|tutor1|MANUAL
+Q054|MORAL|Seorang pelajar menolak ajakan rakan untuk meniru dalam peperiksaan. Nilai yang ditunjukkan ialah...|integriti|kemewahan|kebergantungan|ketamakan|A|MEDIUM|tutor1|MANUAL
+Q055|ADDMATH|Given f(x) = 2x + 3, find f(4).|8|11|14|9|B|EASY|tutor1|MANUAL
+Q056|ADDMATH|Find dy/dx if y = 3x^2.|3x|6x|6x^2|x^3|B|EASY|tutor1|MANUAL
+Q057|ADDMATH|What are the roots of x^2 - 4x + 3 = 0?|1 and 3|-1 and -3|2 and 2|-1 and 3|A|EASY|tutor1|MANUAL
+Q058|ADDMATH|Evaluate log2(8).|2|3|4|8|B|EASY|tutor1|MANUAL
+Q059|ADDMATH|x^2 + 4x + k = 0 has two equal roots. Find k.|2|4|8|16|B|MEDIUM|tutor1|MANUAL
+Q060|ADDMATH|Find the integral of 4x^3 dx.|12x^2 + c|x^4 + c|4x^4 + c|x^3 + c|B|MEDIUM|tutor1|MANUAL
+Q061|ADDMATH|Given f(x) = x + 2 and g(x) = 3x, find fg(x).|3x + 2|3x + 6|4x + 2|3x^2 + 2|A|MEDIUM|tutor1|MANUAL
+Q062|ADDMATH|What is the 5th term of the arithmetic progression 3, 7, 11, ...?|15|19|23|20|B|EASY|tutor1|MANUAL
+Q063|ADDMATH|Convert pi radians to degrees.|90 degrees|180 degrees|270 degrees|360 degrees|B|EASY|tutor1|MANUAL
+Q064|ADDMATH|Solve 2^x = 32.|x = 4|x = 5|x = 6|x = 16|B|EASY|tutor1|MANUAL
+Q065|ADDMATH|Find the sum to infinity of the geometric progression 8, 4, 2, ...|14|15|16|32|C|HARD|tutor1|MANUAL
+Q066|ADDMATH|In how many ways can 3 books, chosen from 5 different books, be arranged in a row?|10|20|60|125|C|HARD|tutor1|MANUAL
+Q067|PHY|What is the SI unit of force?|joule|newton|watt|pascal|B|EASY|tutor1|MANUAL
+Q068|PHY|Which of these is a vector quantity?|speed|mass|velocity|time|C|EASY|tutor1|MANUAL
+Q069|PHY|A car accelerates uniformly from rest to 20 m/s in 5 s. What is its acceleration?|4 m/s^2|5 m/s^2|15 m/s^2|100 m/s^2|A|EASY|tutor1|MANUAL
+Q070|PHY|What force is needed to accelerate a 2 kg mass at 3 m/s^2?|1.5 N|5 N|6 N|9 N|C|EASY|tutor1|MANUAL
+Q071|PHY|A 12 V battery is connected across a 4 ohm resistor. What is the current?|0.33 A|3 A|16 A|48 A|B|EASY|tutor1|MANUAL
+Q072|PHY|Which phenomenon makes a straw look bent in a glass of water?|reflection|refraction|diffraction|interference|B|EASY|tutor1|MANUAL
+Q073|PHY|What is the momentum of a 2 kg object moving at 5 m/s?|2.5 kg m/s|7 kg m/s|10 kg m/s|25 kg m/s|C|MEDIUM|tutor1|MANUAL
+Q074|PHY|Pressure in a liquid depends on...|the depth and density of the liquid|the shape of the container|the surface area of the container|the volume of the liquid|A|MEDIUM|tutor1|MANUAL
+Q075|PHY|Two 6 ohm resistors are connected in parallel. What is the effective resistance?|12 ohm|6 ohm|3 ohm|1.5 ohm|C|MEDIUM|tutor1|MANUAL
+Q076|PHY|A wave has a frequency of 50 Hz and a wavelength of 2 m. What is its speed?|25 m/s|52 m/s|100 m/s|200 m/s|C|MEDIUM|tutor1|MANUAL
+Q077|PHY|Which radiation is stopped by a sheet of paper?|alpha|beta|gamma|X-ray|A|MEDIUM|tutor1|MANUAL
+Q078|PHY|How much heat raises 2 kg of water by 10 degrees C? (c = 4200 J per kg per degree C)|8400 J|42000 J|84000 J|840000 J|C|HARD|tutor1|MANUAL
+Q079|CHEM|The proton number of an atom is the number of...|neutrons|protons|electrons in the outer shell|protons and neutrons|B|EASY|tutor1|MANUAL
+Q080|CHEM|What is the chemical formula of water?|H2O|HO2|H2O2|OH|A|EASY|tutor1|MANUAL
+Q081|CHEM|What is the pH of a neutral solution at 25 degrees C?|0|1|7|14|C|EASY|tutor1|MANUAL
+Q082|CHEM|Elements in the same group of the Periodic Table have the same number of...|protons|neutrons|valence electrons|shells|C|MEDIUM|tutor1|MANUAL
+Q083|CHEM|Which gas is released when zinc reacts with dilute hydrochloric acid?|oxygen|hydrogen|chlorine|carbon dioxide|B|EASY|tutor1|MANUAL
+Q084|CHEM|How many moles are in 36 g of water? (H = 1, O = 16)|1 mol|2 mol|18 mol|36 mol|B|MEDIUM|tutor1|MANUAL
+Q085|CHEM|What type of bond is found in sodium chloride?|ionic bond|covalent bond|metallic bond|hydrogen bond|A|EASY|tutor1|MANUAL
+Q086|CHEM|Group 18 elements are unreactive because they...|are gases|have a stable duplet or octet electron arrangement|have many protons|are found in air|B|MEDIUM|tutor1|MANUAL
+Q087|CHEM|In terms of electron transfer, oxidation is...|gain of electrons|loss of electrons|gain of protons|loss of neutrons|B|MEDIUM|tutor1|MANUAL
+Q088|CHEM|What is the electron arrangement of a sodium atom (proton number 11)?|2.8.1|2.9|2.8.2|2.1.8|A|MEDIUM|tutor1|MANUAL
+Q089|CHEM|Which substance is a strong alkali?|sodium hydroxide|ammonia solution|ethanoic acid|sodium chloride|A|MEDIUM|tutor1|MANUAL
+Q090|CHEM|What is the volume of 0.5 mol of gas at STP? (molar volume = 22.4 dm^3/mol)|5.6 dm^3|11.2 dm^3|22.4 dm^3|44.8 dm^3|B|HARD|tutor1|MANUAL
+Q091|BIO|In which organelle does aerobic respiration take place?|nucleus|ribosome|mitochondrion|chloroplast|C|EASY|tutor1|MANUAL
+Q092|BIO|Which structure is found in plant cells but not in animal cells?|nucleus|cell membrane|cell wall|mitochondrion|C|EASY|tutor1|MANUAL
+Q093|BIO|What is the basic unit of life?|tissue|organ|cell|system|C|EASY|tutor1|MANUAL
+Q094|BIO|Which enzyme digests starch in the mouth?|pepsin|lipase|salivary amylase|trypsin|C|EASY|tutor1|MANUAL
+Q095|BIO|Movement of water molecules across a partially permeable membrane from a dilute to a concentrated solution is called...|diffusion|osmosis|active transport|phagocytosis|B|EASY|tutor1|MANUAL
+Q096|BIO|What are the products of photosynthesis?|glucose and oxygen|carbon dioxide and water|glucose and carbon dioxide|oxygen and water|A|EASY|tutor1|MANUAL
+Q097|BIO|Which type of cell division produces gametes?|mitosis|meiosis|binary fission|budding|B|MEDIUM|tutor1|MANUAL
+Q098|BIO|Which blood component helps blood to clot?|red blood cells|white blood cells|platelets|plasma proteins only|C|EASY|tutor1|MANUAL
+Q099|BIO|Human red blood cells have no nucleus. What is the advantage?|They live longer|More space to carry haemoglobin and oxygen|They can divide faster|They can fight germs|B|MEDIUM|tutor1|MANUAL
+Q100|BIO|Which part of the brain controls balance and coordination?|cerebrum|cerebellum|medulla oblongata|hypothalamus|B|MEDIUM|tutor1|MANUAL
+Q101|BIO|Which organ produces insulin?|liver|pancreas|kidney|stomach|B|MEDIUM|tutor1|MANUAL
+Q102|BIO|Two heterozygous tall plants (Tt x Tt) are crossed. What is the ratio of tall to short offspring?|1:1|3:1|1:2:1|9:3:3:1|B|HARD|tutor1|MANUAL
+Q103|BM|Peribahasa 'bagai menatang minyak yang penuh' bermaksud...|membazir minyak|menjaga dengan penuh kasih sayang|berniaga minyak|bekerja dengan cuai|B|EASY|tutor1|MANUAL
+Q104|BM|Peribahasa 'sediakan payung sebelum hujan' bermaksud...|bersedia sebelum sesuatu berlaku|suka bermain hujan|menyesal kemudian|membeli barang mahal|A|EASY|tutor1|MANUAL
+Q105|BM|Peribahasa 'melentur buluh biarlah dari rebungnya' bermaksud...|mendidik anak sejak kecil|bekerja keras ketika tua|menebang buluh muda|menanam pokok buluh|A|EASY|tutor1|MANUAL
+Q106|BM|Peribahasa 'berat sama dipikul, ringan sama dijinjing' bermaksud...|bekerja seorang diri|membawa barang berat|tidak mahu membantu|bersama-sama dalam susah dan senang|D|EASY|tutor1|MANUAL
+Q107|BM|Peribahasa 'seperti kacang lupakan kulit' merujuk kepada orang yang...|lupa akan asal usul atau orang yang pernah membantunya|suka makan kacang|sangat rajin|sentiasa berterima kasih|A|EASY|tutor1|MANUAL
+Q108|BM|Peribahasa 'bagai isi dengan kuku' bermaksud...|suka berpura-pura|sangat rapat atau karib|selalu bergaduh|tidak mengenali satu sama lain|B|EASY|tutor1|MANUAL
+Q109|BM|Peribahasa 'sambil menyelam minum air' bermaksud...|tidak pandai berenang|meminum air sungai|melakukan dua pekerjaan serentak|membuang masa|C|EASY|tutor1|MANUAL
+Q110|BM|Peribahasa 'yang bulat tidak datang bergolek, yang pipih tidak datang melayang' bermaksud...|kejayaan memerlukan usaha|bola sentiasa bergolek|jangan bermain di jalan raya|rezeki datang sendiri|A|MEDIUM|tutor1|MANUAL
+Q111|BM|Peribahasa 'ukur baju di badan sendiri' bermaksud...|melakukan sesuatu mengikut kemampuan diri|menjahit baju sendiri|meminjam baju kawan|membeli baju yang mahal|A|MEDIUM|tutor1|MANUAL
+Q112|BM|Peribahasa 'bagai cendawan tumbuh selepas hujan' bermaksud...|tumbuhan yang mati|cendawan beracun|cuaca yang buruk|terlalu banyak dan bertambah dengan cepat|D|EASY|tutor1|MANUAL
+Q113|BM|Peribahasa 'di mana bumi dipijak, di situ langit dijunjung' bermaksud...|suka mengembara|melihat langit pada waktu malam|menghormati adat tempat yang didiami|tidak mahu berpindah|C|MEDIUM|tutor1|MANUAL
+Q114|BM|Peribahasa 'ikut resmi padi, makin berisi makin tunduk' bermaksud...|orang yang sombong|petani yang rajin|padi yang rosak|makin berilmu makin merendah diri|D|MEDIUM|tutor1|MANUAL
+Q115|BM|Peribahasa 'bersatu teguh, bercerai roboh' menekankan kepentingan...|perpaduan|kekayaan|kebebasan|persaingan|A|EASY|tutor1|MANUAL
+Q116|BM|Peribahasa 'ada gula ada semut' bermaksud...|kedai gula yang kotor|orang yang suka manisan|tempat yang mendatangkan keuntungan akan dikunjungi ramai|semut suka makanan manis|C|MEDIUM|tutor1|MANUAL
+Q117|BM|Peribahasa 'bagai pinang dibelah dua' bermaksud...|buah yang rosak|dua orang yang bergaduh|pembahagian yang tidak adil|pasangan yang sangat sepadan|D|EASY|tutor1|MANUAL
+Q118|BM|Peribahasa 'air yang tenang jangan disangka tiada buaya' bermaksud...|sungai yang selamat|buaya suka air tenang|jangan berenang di sungai|orang yang pendiam jangan dipandang rendah|D|MEDIUM|tutor1|MANUAL
+Q119|BM|Peribahasa 'seperti melepaskan anjing tersepit' bermaksud...|menyelamatkan haiwan|menolong orang yang tidak mengenang budi|menjaga haiwan peliharaan|membuang masa|B|HARD|tutor1|MANUAL
+Q120|BM|Peribahasa 'hendak seribu daya, tak hendak seribu dalih' bermaksud...|ramai yang membantu|suka berdalih|seribu cara untuk gagal|jika mahu ada jalan, jika tidak mahu ada banyak alasan|D|MEDIUM|tutor1|MANUAL
+Q121|BM|Peribahasa 'genggam bara api biar sampai jadi arang' bermaksud...|membakar sampah|cepat berputus asa|tekun berusaha hingga berjaya|bermain api|C|HARD|tutor1|MANUAL
+Q122|BM|Peribahasa 'harimau mati meninggalkan belang, manusia mati meninggalkan nama' bermaksud...|harimau sangat garang|manusia takut harimau|jasa baik seseorang akan dikenang|nama perlu ditulis|C|MEDIUM|tutor1|MANUAL
+Q123|BM|Peribahasa 'air dicincang tidak akan putus' bermaksud...|air tidak boleh dipotong|hubungan persaudaraan tidak akan putus walaupun bergaduh|kerja yang sia-sia|sungai yang panjang|B|HARD|tutor1|MANUAL
+Q124|BM|Peribahasa 'seperti ayam kehilangan induk' bermaksud...|ladang ayam yang besar|keadaan kucar-kacir tanpa ketua|ayam yang sesat|anak yang manja|B|MEDIUM|tutor1|MANUAL
+Q125|BM|Simpulan bahasa 'ringan tulang' bermaksud...|lemah|rajin bekerja|kurus|malas|B|EASY|tutor1|MANUAL
+Q126|BM|Simpulan bahasa 'berat tulang' bermaksud...|malas|rajin|gemuk|kuat|A|EASY|tutor1|MANUAL
+Q127|BM|Simpulan bahasa 'panjang tangan' bermaksud...|pandai melukis|suka menolong|suka mencuri|tinggi lampai|C|EASY|tutor1|MANUAL
+Q128|BM|Simpulan bahasa 'mulut murai' bermaksud...|suka makan|pandai menyanyi|suka bercakap atau becok|pendiam|C|EASY|tutor1|MANUAL
+Q129|BM|Simpulan bahasa 'cakar ayam' bermaksud...|kaki yang cedera|tulisan yang buruk|ayam yang garang|lukisan yang cantik|B|EASY|tutor1|MANUAL
+Q130|BM|Simpulan bahasa 'kepala batu' bermaksud...|tukang batu|sakit kepala|bijak|degil|D|EASY|tutor1|MANUAL
+Q131|BM|Simpulan bahasa 'hidung tinggi' bermaksud...|baik hati|cerdik|cantik|sombong|D|EASY|tutor1|MANUAL
+Q132|BM|Simpulan bahasa 'buah hati' bermaksud...|buah yang manis|hadiah|penyakit jantung|orang yang sangat disayangi|D|EASY|tutor1|MANUAL
+Q133|BM|Simpulan bahasa 'anak emas' bermaksud...|anak orang kaya|anak yang nakal|orang yang paling disayangi berbanding yang lain|tukang emas|C|EASY|tutor1|MANUAL
+Q134|BM|Simpulan bahasa 'kera sumbang' bermaksud...|orang yang tidak suka bergaul|orang yang suka menyanyi|kera yang liar|orang yang lucu|A|MEDIUM|tutor1|MANUAL
+Q135|BM|Simpulan bahasa 'lintah darat' bermaksud...|orang yang dermawan|petani|orang yang meminjamkan wang dengan bunga yang tinggi|haiwan di darat|C|MEDIUM|tutor1|MANUAL
+Q136|BM|Simpulan bahasa 'naik darah' bermaksud...|takut|marah|gembira|sakit|B|EASY|tutor1|MANUAL
+Q137|BM|Simpulan bahasa 'tikam lidah' bermaksud...|sakit lidah|menyanyi|berbisik|bertengkar mulut|D|MEDIUM|tutor1|MANUAL
+Q138|BM|Simpulan bahasa 'pilih kasih' bermaksud...|setia|penyayang|tidak adil|pandai memilih|C|EASY|tutor1|MANUAL
+Q139|BM|Simpulan bahasa 'otak udang' bermaksud...|suka makanan laut|bijak|pelupa|bodoh|D|EASY|tutor1|MANUAL
+Q140|BM|Simpulan bahasa 'makan suap' bermaksud...|menerima rasuah|rajin|makan bersuap|lapar|A|MEDIUM|tutor1|MANUAL
+Q141|BM|Simpulan bahasa 'kaki ayam' bermaksud...|kaki yang kecil|suka berjalan|cedera|tidak berkasut|D|EASY|tutor1|MANUAL
+Q142|BM|Pilih penjodoh bilangan yang betul: se___ surat.|buah|batang|pucuk|helai|C|EASY|tutor1|MANUAL
+Q143|BM|Pilih penjodoh bilangan yang betul: se___ cincin.|biji|utas|bentuk|keping|C|MEDIUM|tutor1|MANUAL
+Q144|BM|Pilih penjodoh bilangan yang betul: se___ payung.|batang|kaki|helai|buah|B|MEDIUM|tutor1|MANUAL
+Q145|BM|Pilih penjodoh bilangan yang betul: se___ bunga.|kuntum|ekor|biji|helai|A|EASY|tutor1|MANUAL
+Q146|BM|Pilih penjodoh bilangan yang betul: se___ pisau.|bilah|buah|batang|utas|A|EASY|tutor1|MANUAL
+Q147|BM|Pilih penjodoh bilangan yang betul: se___ tali.|helai|batang|keping|utas|D|EASY|tutor1|MANUAL
+Q148|BM|Pilih penjodoh bilangan yang betul: se___ kain.|helai|keping|batang|buah|A|EASY|tutor1|MANUAL
+Q149|BM|Pilih penjodoh bilangan yang betul: se___ durian.|bilah|ulas|utas|helai|B|MEDIUM|tutor1|MANUAL
+Q150|BM|Pilih penjodoh bilangan yang betul: se___ gambar.|kuntum|keping|batang|ekor|B|EASY|tutor1|MANUAL
+Q151|BM|Pilih ayat yang menggunakan kata sendi nama dengan betul.|Dia datang dari Kuala Lumpur.|Dia datang pada Kuala Lumpur.|Dia datang ke daripada Kuala Lumpur.|Dia datang daripada Kuala Lumpur.|A|MEDIUM|tutor1|MANUAL
+Q152|BM|Pilih ayat yang betul.|Meja itu dibuat di kayu.|Meja itu dibuat ke kayu.|Meja itu dibuat dari kayu.|Meja itu dibuat daripada kayu.|D|MEDIUM|tutor1|MANUAL
+Q153|BM|Pilih ayat yang betul.|Ali lebih tinggi daripada Ahmad.|Ali lebih tinggi dari Ahmad.|Ali lebih tinggi pada Ahmad.|Ali lebih tinggi kepada Ahmad.|A|MEDIUM|tutor1|MANUAL
+Q154|BM|Pilih ayat yang betul.|Surat itu diberikan ke guru besar.|Surat itu diberikan kepada guru besar.|Surat itu diberikan di guru besar.|Surat itu diberikan dari guru besar.|B|MEDIUM|tutor1|MANUAL
+Q155|BM|Pilih ayat yang betul.|Mesyuarat itu akan diadakan ke pukul 8 pagi.|Mesyuarat itu akan diadakan di pukul 8 pagi.|Mesyuarat itu akan diadakan dari pada pukul 8 pagi.|Mesyuarat itu akan diadakan pada pukul 8 pagi.|D|MEDIUM|tutor1|MANUAL
+Q156|BM|Pilih ayat yang betul.|Semua murid berbaris di padang.|Banyak murid-murid berbaris di padang.|Para murid-murid berbaris di padang.|Semua murid-murid berbaris di padang.|A|MEDIUM|tutor1|MANUAL
+Q157|BM|Pilih ayat yang betul.|Para-para hadirin dipersilakan duduk.|Para hadirin dipersilakan duduk.|Para hadirin-hadirin dipersilakan duduk.|Semua para hadirin dipersilakan duduk.|B|MEDIUM|tutor1|MANUAL
+Q158|BM|Pilih ayat yang betul.|Saya akan pergi kepada Johor Bahru esok.|Saya akan pergi di Johor Bahru esok.|Saya akan pergi pada Johor Bahru esok.|Saya akan pergi ke Johor Bahru esok.|D|EASY|tutor1|MANUAL
+Q159|BM|Pilih ejaan yang betul.|kualiti-an|kwaliti|kualiti|kuwaliti|C|EASY|tutor1|MANUAL
+Q160|BM|Pilih ejaan yang betul.|sisitem|systim|sistem|sistim|C|EASY|tutor1|MANUAL
+Q161|BM|Pilih ejaan yang betul.|teknoloji|teknologhi|tekhnologi|teknologi|D|EASY|tutor1|MANUAL
+Q162|BM|Pilih ejaan yang betul.|aktivity|aktiviti|aktifiti|aktiviteh|B|EASY|tutor1|MANUAL
+Q163|BM|Pilih ejaan yang betul.|karena|karana|kerana|kerna|C|EASY|tutor1|MANUAL
+Q164|BM|Perkataan 'makanan' dibentuk dengan menggunakan...|awalan|akhiran|apitan|sisipan|B|EASY|tutor1|MANUAL
+Q165|BM|Perkataan 'pelajaran' dibentuk dengan menggunakan...|apitan|akhiran|sisipan|awalan|A|MEDIUM|tutor1|MANUAL
+Q166|BM|Perkataan 'gerigi' dibentuk dengan menggunakan...|apitan|sisipan|akhiran|awalan|B|MEDIUM|tutor1|MANUAL
+Q167|BM|Perkataan 'telunjuk' mengandungi sisipan...|-el-|-in-|-er-|-em-|A|HARD|tutor1|MANUAL
+Q168|BM|Perkataan 'gemuruh' mengandungi sisipan...|-el-|-em-|-in-|-er-|B|HARD|tutor1|MANUAL
+Q169|BM|Kata ganda 'buku-buku' ialah contoh...|kata majmuk|gandaan berentak|gandaan penuh|gandaan separa|C|EASY|tutor1|MANUAL
+Q170|BM|Kata ganda 'gunung-ganang' ialah contoh...|kata majmuk|gandaan berentak|gandaan separa|gandaan penuh|B|MEDIUM|tutor1|MANUAL
+Q171|BM|Kata ganda 'jejari' ialah contoh...|gandaan separa|gandaan berentak|kata majmuk|gandaan penuh|A|MEDIUM|tutor1|MANUAL
+Q172|BM|Kata ganda 'lauk-pauk' ialah contoh...|gandaan separa|kata terbitan|gandaan berentak|gandaan penuh|C|MEDIUM|tutor1|MANUAL
+Q173|BM|Kata ganti nama diri yang sesuai untuk orang yang dihormati ialah...|engkau|dia|ia|beliau|D|EASY|tutor1|MANUAL
+Q174|BM|Dalam ayat 'Wah, cantiknya pemandangan ini!', perkataan 'wah' ialah...|kata adjektif|kata tanya|kata nafi|kata seru|D|EASY|tutor1|MANUAL
+Q175|BM|Pilih kata nafi yang betul: Dia ___ guru, dia doktor.|tidak|jangan|bukan|belum|C|MEDIUM|tutor1|MANUAL
+Q176|BM|Pilih kata nafi yang betul: Adik ___ pergi ke sekolah hari ini kerana demam.|tidak|usah|bukan|jangan|A|MEDIUM|tutor1|MANUAL
+Q177|BM|Perkataan 'sangat' dalam ayat 'Bunga itu sangat cantik.' ialah...|kata kerja|kata nama|kata penguat|kata sendi nama|C|EASY|tutor1|MANUAL
+Q178|BM|Dalam ayat 'Adik menangis.', perkataan 'menangis' ialah...|kata adjektif|kata kerja tak transitif|kata nama|kata kerja transitif|B|MEDIUM|tutor1|MANUAL
+Q179|BM|Dalam ayat 'Ibu memasak nasi.', perkataan 'memasak' ialah...|kata nama|kata kerja transitif|kata kerja tak transitif|kata adjektif|B|MEDIUM|tutor1|MANUAL
+Q180|BM|Dalam ayat 'Ali seorang murid yang rajin.', perkataan 'rajin' ialah...|kata nama|kata kerja|kata adjektif|kata tugas|C|EASY|tutor1|MANUAL
+Q181|BM|Kata panggilan yang sesuai dalam surat kiriman rasmi ialah...|Adik tersayang|Hai kawan|Tuan/Puan|Sahabatku|C|EASY|tutor1|MANUAL
+Q182|BM|Ucapan penutup yang sesuai dalam surat kiriman rasmi ialah...|Sekian, terima kasih.|Salam sayang selalu.|Jumpa lagi!|Bye.|A|EASY|tutor1|MANUAL
+Q183|BM|Surat kiriman tidak rasmi biasanya ditulis kepada...|syarikat|jabatan kerajaan|pengetua sekolah|ahli keluarga atau sahabat|D|EASY|tutor1|MANUAL
+Q184|BM|Bahagian karangan yang menghuraikan isi-isi utama ialah...|isi atau badan karangan|tajuk|penutup|pendahuluan|A|EASY|tutor1|MANUAL
+Q185|BM|Ayat yang mengandungi idea utama dalam sesuatu perenggan dikenali sebagai...|ayat contoh|ayat tanya|ayat topik|ayat penutup|C|MEDIUM|tutor1|MANUAL
+Q186|BM|Pilih ayat aktif.|Karangan itu sudah siap.|Karangan itu ditulis oleh pelajar.|Karangan itu panjang.|Pelajar itu menulis karangan.|D|EASY|tutor1|MANUAL
+Q187|BM|Pilih ayat majmuk.|Ahmad menulis surat.|Ali membaca buku.|Buku itu tebal.|Ali membaca buku dan Ahmad menulis surat.|D|MEDIUM|tutor1|MANUAL
+Q188|BM|Pilih ayat tanya yang betul.|Awak akan pulang bilakah!|Bilakah awak akan pulang?|Bilakah awak akan pulang.|Pulang awak akan bilakah?|B|EASY|tutor1|MANUAL
+Q189|BM|Perkataan 'kebiru-biruan' ialah contoh...|gandaan separa|kata ganda berimbuhan|kata dasar|kata majmuk|B|HARD|tutor1|MANUAL
+Q190|BM|Antonim bagi perkataan 'rajin' ialah...|gigih|tekun|cergas|malas|D|EASY|tutor1|MANUAL
+Q191|BM|Sinonim bagi perkataan 'gembira' ialah...|riang|sedih|marah|bimbang|A|EASY|tutor1|MANUAL
+Q192|BM|Antonim bagi perkataan 'mewah' ialah...|selesa|kaya|daif|senang|C|MEDIUM|tutor1|MANUAL
+Q193|BI|Choose the correct sentence.|He have finished his homework.|He has finished his homework.|He finished his homework already yesterday since.|He has finish his homework.|B|EASY|tutor1|MANUAL
+Q194|BI|Choose the correct sentence.|They was playing football when it started to rain.|They were playing football when it started to rain.|They were play football when it started to rain.|They playing football when it started to rain.|B|MEDIUM|tutor1|MANUAL
+Q195|BI|Choose the correct sentence.|Each of the students have a book.|Each of the student have a book.|Each of the students has a book.|Each students has a book.|C|MEDIUM|tutor1|MANUAL
+Q196|BI|Choose the correct sentence.|I look forward to hearing from you.|I am look forward to hear from you.|I look forward hearing from you.|I look forward to hear from you.|A|MEDIUM|tutor1|MANUAL
+Q197|BI|Choose the correct sentence.|She is more taller than her brother.|She is tallest than her brother.|She is taller than her brother.|She is tall than her brother.|C|EASY|tutor1|MANUAL
+Q198|BI|Choose the correct sentence.|This is the more interesting book I have read.|This is most interesting book I have read.|This is the interestingest book I have read.|This is the most interesting book I have read.|D|EASY|tutor1|MANUAL
+Q199|BI|Choose the correct sentence.|There are fewer students in class today.|There is fewer students in class today.|There are lesser students in class today.|There are less students in class today.|A|HARD|tutor1|MANUAL
+Q200|BI|Choose the correct sentence.|If it will rain, we stay at home.|If it rained, we will stay at home.|If it rains, we will stay at home.|If it rains, we would stayed at home.|C|MEDIUM|tutor1|MANUAL
+Q201|BI|Choose the correct sentence.|If I studied, I would have passed.|If I had studied, I would have passed.|If I have studied, I would passed.|If I had studied, I will pass.|B|HARD|tutor1|MANUAL
+Q202|BI|Choose the correct sentence.|She is working here for five years.|She has been work here for five years.|She working here since five years.|She has been working here for five years.|D|MEDIUM|tutor1|MANUAL
+Q203|BI|Choose the correct question tag: You are coming, ___?|isn't it|aren't you|don't you|are you|B|MEDIUM|tutor1|MANUAL
+Q204|BI|Choose the correct question tag: She can swim, ___?|isn't she|can she|doesn't she|can't she|D|MEDIUM|tutor1|MANUAL
+Q205|BI|Choose the correct question tag: They went home, ___?|weren't they|didn't they|did they|don't they|B|MEDIUM|tutor1|MANUAL
+Q206|BI|Choose the correct word: I have lived here ___ 2010.|since|at|for|from|A|EASY|tutor1|MANUAL
+Q207|BI|Choose the correct word: I have lived here ___ ten years.|on|for|from|since|B|EASY|tutor1|MANUAL
+Q208|BI|Choose the correct word: The meeting is ___ Monday.|by|at|in|on|D|EASY|tutor1|MANUAL
+Q209|BI|Choose the correct word: We will meet ___ 3 p.m.|by|on|at|in|C|EASY|tutor1|MANUAL
+Q210|BI|Choose the correct word: She was born ___ 2008.|on|in|at|by|B|EASY|tutor1|MANUAL
+Q211|BI|Choose the correct word: He is interested ___ science.|with|in|on|at|B|EASY|tutor1|MANUAL
+Q212|BI|Choose the correct word: She is afraid ___ spiders.|at|of|with|from|B|EASY|tutor1|MANUAL
+Q213|BI|Choose the correct word: The book is different ___ the film.|with|from|at|of|B|MEDIUM|tutor1|MANUAL
+Q214|BI|Choose the correct word: Please turn ___ the lights before you leave.|of|away|out|off|D|EASY|tutor1|MANUAL
+Q215|BI|Choose the correct word: The students ___ playing in the field now.|are|was|is|be|A|EASY|tutor1|MANUAL
+Q216|BI|Choose the correct word: The news ___ shocking.|are|was|have been|were|B|MEDIUM|tutor1|MANUAL
+Q217|BI|Choose the correct word: Mathematics ___ my favourite subject.|are|is|were|be|B|MEDIUM|tutor1|MANUAL
+Q218|BI|Choose the correct word: My father, together with my uncles, ___ going fishing.|were|have|are|is|D|HARD|tutor1|MANUAL
+Q219|BI|Choose the correct word: I have ___ umbrella.|a|some|the|an|D|EASY|tutor1|MANUAL
+Q220|BI|Choose the correct word: She plays ___ piano beautifully.|the|an|some|a|A|MEDIUM|tutor1|MANUAL
+Q221|BI|Choose the correct word: ___ sun rises in the east.|A|The|Some|An|B|EASY|tutor1|MANUAL
+Q222|BI|Choose the correct pronoun: The teacher praised Ali and ___.|my|me|I|mine|B|MEDIUM|tutor1|MANUAL
+Q223|BI|Choose the correct pronoun: This bag is ___.|me|I|my|mine|D|EASY|tutor1|MANUAL
+Q224|BI|Choose the correct pronoun: The girl ___ won the prize is my sister.|which|whom|whose|who|D|MEDIUM|tutor1|MANUAL
+Q225|BI|Choose the correct pronoun: The boy ___ bicycle was stolen reported it to the police.|which|whom|whose|who|C|MEDIUM|tutor1|MANUAL
+Q226|BI|Choose the correct pronoun: The car ___ he bought is red.|whom|whose|who|which|D|EASY|tutor1|MANUAL
+Q227|BI|Choose the correct conjunction: She was tired, ___ she kept working.|so|or|because|but|D|EASY|tutor1|MANUAL
+Q228|BI|Choose the correct conjunction: He stayed at home ___ he was sick.|although|but|because|or|C|EASY|tutor1|MANUAL
+Q229|BI|Choose the correct conjunction: ___ it was raining, they went out.|Unless|Although|So|Because|B|MEDIUM|tutor1|MANUAL
+Q230|BI|Choose the correct conjunction: You will fail ___ you study hard.|although|so|because|unless|D|MEDIUM|tutor1|MANUAL
+Q231|BI|Choose the correct form: She enjoys ___ novels.|reads|read|reading|to read|C|MEDIUM|tutor1|MANUAL
+Q232|BI|Choose the correct form: I decided ___ harder.|study|to study|studied|studying|B|MEDIUM|tutor1|MANUAL
+Q233|BI|Choose the correct form: He suggested ___ to the museum.|go|went|going|to go|C|HARD|tutor1|MANUAL
+Q234|BI|Choose the correct form: The letter ___ yesterday.|was posted|posted|is posted|has posting|A|MEDIUM|tutor1|MANUAL
+Q235|BI|Choose the correct form: The bridge ___ next year.|will build|will be built|built|is building|B|MEDIUM|tutor1|MANUAL
+Q236|BI|Choose the correct form: By the time we arrived, the film ___.|was start|starts|has started|had started|D|HARD|tutor1|MANUAL
+Q237|BI|Choose the correct form: Look! The baby ___.|is sleeping|sleeps|has sleep|slept|A|EASY|tutor1|MANUAL
+Q238|BI|Choose the correct form: She ___ to school every day.|walking|is walk|walks|walk|C|EASY|tutor1|MANUAL
+Q239|BI|Choose the correct form: Yesterday, I ___ my grandmother.|visited|visiting|have visited|visit|A|EASY|tutor1|MANUAL
+Q240|BI|Which word is a synonym of 'rapid'?|heavy|slow|calm|fast|D|EASY|tutor1|MANUAL
+Q241|BI|Which word is a synonym of 'assist'?|stop|leave|help|ignore|C|EASY|tutor1|MANUAL
+Q242|BI|Which word is a synonym of 'purchase'?|buy|borrow|lend|sell|A|EASY|tutor1|MANUAL
+Q243|BI|Which word is a synonym of 'commence'?|begin|end|pause|delay|A|MEDIUM|tutor1|MANUAL
+Q244|BI|Which word is a synonym of 'reluctant'?|eager|happy|unwilling|ready|C|MEDIUM|tutor1|MANUAL
+Q245|BI|Which word is a synonym of 'obtain'?|get|lose|throw|give|A|EASY|tutor1|MANUAL
+Q246|BI|Which word is a synonym of 'vital'?|optional|weak|essential|minor|C|MEDIUM|tutor1|MANUAL
+Q247|BI|Which word is a synonym of 'diligent'?|careless|hardworking|lazy|rude|B|MEDIUM|tutor1|MANUAL
+Q248|BI|Which word is the opposite of 'ancient'?|old|antique|historic|modern|D|EASY|tutor1|MANUAL
+Q249|BI|Which word is the opposite of 'increase'?|raise|grow|decrease|expand|C|EASY|tutor1|MANUAL
+Q250|BI|Which word is the opposite of 'brave'?|cowardly|fearless|bold|strong|A|EASY|tutor1|MANUAL
+Q251|BI|Which word is the opposite of 'scarce'?|limited|rare|few|plentiful|D|MEDIUM|tutor1|MANUAL
+Q252|BI|Which word is the opposite of 'accept'?|agree|welcome|reject|receive|C|EASY|tutor1|MANUAL
+Q253|BI|Which word is the opposite of 'temporary'?|short|brief|permanent|passing|C|MEDIUM|tutor1|MANUAL
+Q254|BI|What does the phrasal verb 'give up' mean?|give a present|continue|stop trying|wake up|C|EASY|tutor1|MANUAL
+Q255|BI|What does the phrasal verb 'look after' mean?|look behind|take care of|search for|admire|B|EASY|tutor1|MANUAL
+Q256|BI|What does the phrasal verb 'put off' mean?|switch on|wear|postpone|place|C|MEDIUM|tutor1|MANUAL
+Q257|BI|What does the phrasal verb 'run out of' mean?|run outside|arrive late|escape from|have none left|D|MEDIUM|tutor1|MANUAL
+Q258|BI|What does the phrasal verb 'come across' mean?|find by chance|argue|cross a road|visit|A|MEDIUM|tutor1|MANUAL
+Q259|BI|What does the idiom 'a piece of cake' mean?|a celebration|a dessert|a small amount|something very easy|D|EASY|tutor1|MANUAL
+Q260|BI|What does the idiom 'break the ice' mean?|feel cold|start a friendly conversation|damage something|stop a fight|B|MEDIUM|tutor1|MANUAL
+Q261|BI|What does the idiom 'under the weather' mean?|outdoors|feeling unwell|very happy|in danger|B|MEDIUM|tutor1|MANUAL
+Q262|BI|What does the idiom 'hit the books' mean?|study hard|damage books|go to the library|stop studying|A|MEDIUM|tutor1|MANUAL
+Q263|BI|What does 'once in a blue moon' mean?|very rarely|at night|very often|every month|A|MEDIUM|tutor1|MANUAL
+Q264|BI|Which is the correct plural of 'child'?|childrens|childs|childes|children|D|EASY|tutor1|MANUAL
+Q265|BI|Which is the correct plural of 'mouse' (the animal)?|mice|mouses|mices|mouse|A|EASY|tutor1|MANUAL
+Q266|BI|Which is the correct plural of 'knife'?|knives|knifies|knive|knifes|A|EASY|tutor1|MANUAL
+Q267|BI|Which is the correct plural of 'crisis'?|crises|crisis|crisi|crisises|A|HARD|tutor1|MANUAL
+Q268|BI|Which word is spelt correctly?|necessary|neccesary|necesary|neccessary|A|MEDIUM|tutor1|MANUAL
+Q269|BI|Which word is spelt correctly?|environmant|envirenment|enviroment|environment|D|EASY|tutor1|MANUAL
+Q270|BI|Which word is spelt correctly?|separete|seperate|separate|saperate|C|MEDIUM|tutor1|MANUAL
+Q271|BI|Which word is spelt correctly?|govenment|governmant|goverment|government|D|EASY|tutor1|MANUAL
+Q272|BI|Which word is spelt correctly?|recomend|reccommend|reccomend|recommend|D|MEDIUM|tutor1|MANUAL
+Q273|BI|Choose the reported speech for: She said, 'I will call you.'|She said that she would call me.|She said that she will call me.|She said that I would call you.|She said she calls me.|A|MEDIUM|tutor1|MANUAL
+Q274|BI|Choose the reported speech for: He asked, 'Where do you live?'|He asked where do you live.|He asked where did I live.|He asked where I lived.|He asked me where I live?|C|HARD|tutor1|MANUAL
+Q275|BI|Choose the reported speech for: Mum said, 'Close the door.'|Mum told that close the door.|Mum said me to close the door.|Mum told me to close the door.|Mum told me close the door.|C|MEDIUM|tutor1|MANUAL
+Q276|BI|Which punctuation mark ends a question?|apostrophe|full stop|comma|question mark|D|EASY|tutor1|MANUAL
+Q277|BI|Choose the correctly punctuated sentence.|Its' raining, so bring your umbrella.|It's raining so bring, your umbrella.|Its raining so, bring your umbrella.|It's raining, so bring your umbrella.|D|MEDIUM|tutor1|MANUAL
+Q278|BI|In a formal letter that begins 'Dear Sir', the usual closing is...|See you|Cheers|Yours faithfully|Love|C|MEDIUM|tutor1|MANUAL
+Q279|BI|Which is the best topic sentence for a paragraph about the benefits of reading?|Books can be expensive.|My friend likes comics.|I went to the library yesterday.|Reading brings many benefits to students.|D|EASY|tutor1|MANUAL
+Q280|BI|Which transition word shows a contrast?|However|Furthermore|In addition|Firstly|A|EASY|tutor1|MANUAL
+Q281|BI|Which transition word adds a further point?|Moreover|Nevertheless|Instead|However|A|EASY|tutor1|MANUAL
+Q282|BI|Which transition word introduces a conclusion?|Firstly|In conclusion|Meanwhile|For example|B|EASY|tutor1|MANUAL
+Q283|BI|Which phrase introduces an example?|On the other hand|In contrast|For instance|As a result|C|EASY|tutor1|MANUAL
+Q284|BI|In a review, the writer mainly...|tells a personal story only|writes formal instructions|gives an opinion about something such as a book or film|lists dictionary meanings|C|MEDIUM|tutor1|MANUAL
+Q285|BI|An article for a school magazine should usually have...|a list of references only|a signature at the top|a catchy title|a postal address|C|MEDIUM|tutor1|MANUAL
+Q286|BI|Which sentence is in the passive voice?|The children are eating.|The children like cake.|The cake was eaten by the children.|The children ate the cake.|C|EASY|tutor1|MANUAL
+Q287|SEJ|Kesultanan Melayu Melaka diasaskan oleh...|Sultan Mahmud Syah|Parameswara|Hang Tuah|Tun Perak|B|EASY|tutor1|MANUAL
+Q288|SEJ|Kesultanan Melayu Melaka diasaskan sekitar tahun...|1511|1400|1824|1641|B|MEDIUM|tutor1|MANUAL
+Q289|SEJ|Melaka jatuh ke tangan Portugis pada tahun...|1400|1786|1511|1641|C|EASY|tutor1|MANUAL
+Q290|SEJ|Belanda menawan Melaka daripada Portugis pada tahun...|1786|1511|1641|1824|C|MEDIUM|tutor1|MANUAL
+Q291|SEJ|Ketua angkatan Portugis yang menawan Melaka pada tahun 1511 ialah...|Stamford Raffles|Francis Light|Alfonso de Albuquerque|James Brooke|C|EASY|tutor1|MANUAL
+Q292|SEJ|Undang-undang bertulis Kesultanan Melayu Melaka ialah...|Perlembagaan Persekutuan|Undang-undang Tubuh Johor|Hukum Kanun Melaka|Perjanjian Pangkor|C|MEDIUM|tutor1|MANUAL
+Q293|SEJ|Pembesar yang mengetuai pentadbiran Kesultanan Melayu Melaka selepas sultan ialah...|Syahbandar|Laksamana|Temenggung|Bendahara|D|MEDIUM|tutor1|MANUAL
+Q294|SEJ|Pembesar Melaka yang bertanggungjawab atas angkatan laut ialah...|Bendahara|Penghulu Bendahari|Laksamana|Temenggung|C|MEDIUM|tutor1|MANUAL
+Q295|SEJ|Pembesar Melaka yang mengurus hal ehwal pelabuhan ialah...|Syahbandar|Bendahara|Temenggung|Laksamana|A|MEDIUM|tutor1|MANUAL
+Q296|SEJ|Bendahara Melaka yang terkenal kerana kebijaksanaannya ialah...|Tun Fatimah|Tun Teja|Hang Jebat|Tun Perak|D|MEDIUM|tutor1|MANUAL
+Q297|SEJ|Pulau Pinang dibuka oleh Francis Light pada tahun...|1786|1874|1824|1819|A|MEDIUM|tutor1|MANUAL
+Q298|SEJ|Singapura dibuka oleh Stamford Raffles pada tahun...|1786|1896|1824|1819|D|MEDIUM|tutor1|MANUAL
+Q299|SEJ|Perjanjian Inggeris-Belanda ditandatangani pada tahun...|1824|1896|1786|1874|A|MEDIUM|tutor1|MANUAL
+Q300|SEJ|Negeri-negeri Selat terdiri daripada...|Johor, Melaka dan Pahang|Perak, Selangor dan Pahang|Pulau Pinang, Melaka dan Singapura|Kedah, Perlis dan Kelantan|C|EASY|tutor1|MANUAL
+Q301|SEJ|Perjanjian Pangkor yang memperkenalkan sistem Residen di Perak ditandatangani pada tahun...|1874|1909|1824|1896|A|MEDIUM|tutor1|MANUAL
+Q302|SEJ|Residen British pertama di Perak ialah...|J.W.W. Birch|Hugh Low|Frank Swettenham|Francis Light|A|MEDIUM|tutor1|MANUAL
+Q303|SEJ|Tokoh yang memimpin penentangan terhadap J.W.W. Birch di Pasir Salak ialah...|Datuk Maharaja Lela|Tok Janggut|Rentap|Mat Kilau|A|MEDIUM|tutor1|MANUAL
+Q304|SEJ|Negeri-negeri Melayu Bersekutu dibentuk pada tahun...|1874|1896|1909|1946|B|MEDIUM|tutor1|MANUAL
+Q305|SEJ|Negeri-negeri Melayu Bersekutu terdiri daripada...|Johor, Melaka dan Pahang|Perak, Selangor, Negeri Sembilan dan Pahang|Pulau Pinang, Melaka dan Singapura|Kedah, Perlis, Kelantan dan Terengganu|B|MEDIUM|tutor1|MANUAL
+Q306|SEJ|Mat Kilau menentang British di negeri...|Perak|Pahang|Kelantan|Terengganu|B|EASY|tutor1|MANUAL
+Q307|SEJ|Tok Janggut menentang British di negeri...|Kedah|Perak|Kelantan|Pahang|C|MEDIUM|tutor1|MANUAL
+Q308|SEJ|Rentap menentang pemerintahan Brooke di...|Sabah|Perak|Pahang|Sarawak|D|MEDIUM|tutor1|MANUAL
+Q309|SEJ|Mat Salleh menentang Syarikat Borneo Utara British di...|Johor|Perak|Sarawak|Sabah|D|MEDIUM|tutor1|MANUAL
+Q310|SEJ|Haji Abdul Rahman Limbong menentang British di negeri...|Kelantan|Terengganu|Perak|Selangor|B|HARD|tutor1|MANUAL
+Q311|SEJ|Majalah Al-Imam yang menyebarkan idea pembaharuan Islam diterbitkan pada tahun...|1946|1906|1938|1926|B|HARD|tutor1|MANUAL
+Q312|SEJ|Kesatuan Melayu Muda (KMM) ditubuhkan pada tahun 1938 oleh...|Tunku Abdul Rahman|Dato' Onn Jaafar|Burhanuddin al-Helmy|Ibrahim Yaakob|D|HARD|tutor1|MANUAL
+Q313|SEJ|Tentera Jepun mula mendarat di Tanah Melayu di...|Pulau Pinang|Johor Bahru|Melaka|Kota Bharu|D|MEDIUM|tutor1|MANUAL
+Q314|SEJ|Tentera Jepun mendarat di Tanah Melayu pada...|1 April 1946|15 Ogos 1945|31 Ogos 1957|8 Disember 1941|D|MEDIUM|tutor1|MANUAL
+Q315|SEJ|Pendudukan Jepun di Tanah Melayu berakhir pada tahun...|1948|1957|1945|1941|C|EASY|tutor1|MANUAL
+Q316|SEJ|Selepas Jepun menyerah kalah, pasukan bersenjata Parti Komunis Malaya yang bermaharajalela seketika dikenali sebagai...|Bintang Tiga|Home Guard|Rejimen Askar Melayu Diraja|Askar Melayu|A|MEDIUM|tutor1|MANUAL
+Q317|SEJ|Selepas Perang Dunia Kedua, Tanah Melayu ditadbir seketika oleh...|British Military Administration (BMA)|Malayan Union|Negeri-negeri Selat|Parti Perikatan|A|HARD|tutor1|MANUAL
+Q318|SEJ|Gabenor pertama Malayan Union ialah...|Sir Henry Gurney|Sir Harold MacMichael|Sir Edward Gent|Sir Gerald Templer|C|HARD|tutor1|MANUAL
+Q319|SEJ|Wakil British yang mendapatkan tandatangan Raja-raja Melayu bagi Malayan Union ialah...|Sir Harold MacMichael|Lord Cobbold|Lord Reid|Francis Light|A|HARD|tutor1|MANUAL
+Q320|SEJ|Prinsip kerakyatan yang longgar dalam Malayan Union ialah...|kerakyatan secara warisan sahaja|jus sanguinis|kerakyatan bagi orang Melayu sahaja|jus soli|D|MEDIUM|tutor1|MANUAL
+Q321|SEJ|Antara sebab orang Melayu menentang Malayan Union ialah...|Bahasa Melayu dijadikan bahasa rasmi|cukai dihapuskan|British meninggalkan Tanah Melayu|kuasa Raja-raja Melayu dikurangkan|D|MEDIUM|tutor1|MANUAL
+Q322|SEJ|Kongres Melayu Se-Malaya yang pertama diadakan pada Mac 1946 di...|Istana Johor|Padang Pahlawan, Melaka|Stadium Merdeka|Kelab Sultan Sulaiman, Kuala Lumpur|D|HARD|tutor1|MANUAL
+Q323|SEJ|Presiden pertama UMNO ialah...|Dato' Onn Jaafar|Tunku Abdul Rahman|Tun Abdul Razak|Tun Hussein Onn|A|EASY|tutor1|MANUAL
+Q324|SEJ|Persekutuan Tanah Melayu 1948 dibentuk pada...|31 Ogos 1957|1 Februari 1948|16 September 1963|1 April 1946|B|MEDIUM|tutor1|MANUAL
+Q325|SEJ|Darurat diisytiharkan di Tanah Melayu pada tahun...|1969|1957|1945|1948|D|EASY|tutor1|MANUAL
+Q326|SEJ|Darurat di Tanah Melayu ditamatkan secara rasmi pada tahun...|1963|1960|1948|1957|B|MEDIUM|tutor1|MANUAL
+Q327|SEJ|Rancangan Briggs bertujuan...|memindahkan penduduk ke kampung baru untuk memutuskan bekalan kepada komunis|membina jalan kereta api|memperkenalkan pilihan raya|menubuhkan sekolah vernakular|A|MEDIUM|tutor1|MANUAL
+Q328|SEJ|Pesuruhjaya Tinggi British yang terkenal dengan strategi 'memenangi hati dan fikiran rakyat' ialah...|Sir Henry Gurney|Lord Reid|Sir Gerald Templer|Sir Edward Gent|C|MEDIUM|tutor1|MANUAL
+Q329|SEJ|Pesuruhjaya Tinggi British yang dibunuh oleh komunis pada tahun 1951 ialah...|Sir Henry Gurney|Sir Gerald Templer|Sir Edward Gent|J.W.W. Birch|A|HARD|tutor1|MANUAL
+Q330|SEJ|Rundingan Baling 1955 diadakan dengan pemimpin Parti Komunis Malaya iaitu...|Lai Teck|Tan Cheng Lock|Chin Peng|Rashid Maidin|C|MEDIUM|tutor1|MANUAL
+Q331|SEJ|Sistem Ahli yang memberi peluang pemimpin tempatan mentadbir diperkenalkan pada tahun...|1963|1951|1957|1946|B|HARD|tutor1|MANUAL
+Q332|SEJ|Pilihan raya umum pertama Persekutuan Tanah Melayu diadakan pada tahun...|1959|1957|1948|1955|D|MEDIUM|tutor1|MANUAL
+Q333|SEJ|Dalam pilihan raya umum 1955, Parti Perikatan memenangi...|26 daripada 52 kerusi|40 daripada 52 kerusi|semua 52 kerusi|51 daripada 52 kerusi|D|HARD|tutor1|MANUAL
+Q334|SEJ|Parti Perikatan dianggotai oleh...|UMNO, MCA dan MIC|MCA, MIC dan PKM|UMNO, PAS dan MCA|UMNO, KMM dan API|A|EASY|tutor1|MANUAL
+Q335|SEJ|Rombongan kemerdekaan ke London pada tahun 1956 diketuai oleh...|Dato' Onn Jaafar|Tunku Abdul Rahman|Tan Cheng Lock|Tun Abdul Razak|B|EASY|tutor1|MANUAL
+Q336|SEJ|Tarikh kemerdekaan diumumkan oleh Tunku di Padang Pahlawan, Bandar Hilir, Melaka pada tahun...|1956|1957|1955|1963|A|HARD|tutor1|MANUAL
+Q337|SEJ|Pengisytiharan kemerdekaan pada 31 Ogos 1957 dibuat di...|Padang Pahlawan|Parlimen|Stadium Merdeka|Dataran Merdeka|C|EASY|tutor1|MANUAL
+Q338|SEJ|Tunku Abdul Rahman melaungkan perkataan 'Merdeka' sebanyak...|tujuh kali|sembilan kali|tiga kali|lima kali|A|MEDIUM|tutor1|MANUAL
+Q339|SEJ|Gagasan Malaysia dikemukakan oleh Tunku Abdul Rahman pada tahun...|1965|1963|1961|1957|C|MEDIUM|tutor1|MANUAL
+Q340|SEJ|Suruhanjaya Cobbold ditubuhkan untuk...|menggubal Perlembagaan 1957|meninjau pendapat rakyat Sabah dan Sarawak tentang Malaysia|mengendalikan pilihan raya|menamatkan Darurat|B|MEDIUM|tutor1|MANUAL
+Q341|SEJ|Negeri yang menarik diri daripada menyertai Malaysia pada tahun 1963 ialah...|Sarawak|Singapura|Brunei|Sabah|C|EASY|tutor1|MANUAL
+Q342|SEJ|Negara yang melancarkan Konfrontasi terhadap pembentukan Malaysia ialah...|Indonesia|Filipina|Singapura|Thailand|A|EASY|tutor1|MANUAL
+Q343|SEJ|Filipina membantah pembentukan Malaysia kerana menuntut...|Brunei|Sabah|Sarawak|Pulau Pinang|B|MEDIUM|tutor1|MANUAL
+Q344|SEJ|Konfrontasi Indonesia terhadap Malaysia berakhir pada tahun...|1966|1965|1963|1969|A|MEDIUM|tutor1|MANUAL
+Q345|SEJ|Ketua Menteri Sabah yang pertama ialah...|Tun Abdul Razak|Stephen Kalong Ningkan|Tun Mustapha|Tun Fuad Stephens|D|HARD|tutor1|MANUAL
+Q346|SEJ|Ketua Menteri Sarawak yang pertama ialah...|Rentap|Stephen Kalong Ningkan|Tun Fuad Stephens|Abdul Rahman Ya'kub|B|HARD|tutor1|MANUAL
+Q347|SEJ|Peristiwa 13 Mei berlaku pada tahun...|1965|1971|1969|1970|C|EASY|tutor1|MANUAL
+Q348|SEJ|Badan yang ditubuhkan untuk memulihkan keamanan selepas Peristiwa 13 Mei ialah...|Majlis Raja-Raja|Suruhanjaya Reid|Suruhanjaya Cobbold|Majlis Gerakan Negara (MAGERAN)|D|MEDIUM|tutor1|MANUAL
+Q349|SEJ|MAGERAN diketuai oleh...|Tunku Abdul Rahman|Tun Hussein Onn|Tun Dr. Ismail|Tun Abdul Razak|D|MEDIUM|tutor1|MANUAL
+Q350|SEJ|Dasar Ekonomi Baru (DEB) diperkenalkan pada tahun...|1991|1957|1971|1969|C|MEDIUM|tutor1|MANUAL
+Q351|SEJ|Matlamat serampang dua mata Dasar Ekonomi Baru ialah...|membina lebuh raya dan lapangan terbang|menambah tentera dan polis|membasmi kemiskinan dan menyusun semula masyarakat|menarik pelancong dan pelabur|C|MEDIUM|tutor1|MANUAL
+Q352|SEJ|Perkara dalam Perlembagaan Persekutuan yang menetapkan Bahasa Melayu sebagai bahasa kebangsaan ialah...|Perkara 152|Perkara 153|Perkara 20|Perkara 3|A|HARD|tutor1|MANUAL
+Q353|SEJ|Perkara 153 Perlembagaan Persekutuan berkaitan dengan...|pilihan raya|bahasa kebangsaan|agama Islam|kedudukan istimewa orang Melayu dan bumiputera Sabah dan Sarawak|D|HARD|tutor1|MANUAL
+Q354|SEJ|Ketua Utama Negara Malaysia ialah...|Perdana Menteri|Speaker Dewan Rakyat|Yang di-Pertuan Agong|Ketua Hakim Negara|C|EASY|tutor1|MANUAL
+Q355|SEJ|Yang di-Pertuan Agong dipilih oleh...|rakyat melalui pilihan raya|Dewan Rakyat|Perdana Menteri|Majlis Raja-Raja|D|EASY|tutor1|MANUAL
+Q356|SEJ|Tempoh jawatan Yang di-Pertuan Agong ialah...|4 tahun|6 tahun|seumur hidup|5 tahun|D|EASY|tutor1|MANUAL
+Q357|SEJ|Yang di-Pertuan Agong yang pertama ialah...|Tuanku Syed Putra|Sultan Ismail Nasiruddin|Sultan Hisamuddin Alam Shah|Tuanku Abdul Rahman|D|MEDIUM|tutor1|MANUAL
+Q358|SEJ|Parlimen Malaysia terdiri daripada...|Perdana Menteri dan Kabinet|Yang di-Pertuan Agong, Dewan Negara dan Dewan Rakyat|Mahkamah Persekutuan dan Mahkamah Tinggi|Dewan Rakyat sahaja|B|MEDIUM|tutor1|MANUAL
+Q359|SEJ|Badan yang menggubal undang-undang di Malaysia ialah...|Badan Eksekutif|Badan Perundangan|Suruhanjaya Pilihan Raya|Badan Kehakiman|B|EASY|tutor1|MANUAL
+Q360|SEJ|Konsep pengasingan kuasa membahagikan kuasa kepada...|Persekutuan dan negeri sahaja|kerajaan dan pembangkang|Raja dan rakyat|Badan Perundangan, Badan Eksekutif dan Badan Kehakiman|D|MEDIUM|tutor1|MANUAL
+Q361|SEJ|Sistem pemerintahan Malaysia ialah...|Raja Mutlak|Raja Berperlembagaan dan Demokrasi Berparlimen|Pemerintahan tentera|Republik|B|EASY|tutor1|MANUAL
+Q362|SEJ|Undang-undang tertinggi di Malaysia ialah...|Rukun Negara|Hukum Kanun Melaka|Perlembagaan Persekutuan|Akta Pendidikan|C|EASY|tutor1|MANUAL
+Q363|SEJ|Pilihan raya umum di Malaysia mesti diadakan sekurang-kurangnya sekali dalam tempoh...|4 tahun|7 tahun|5 tahun|3 tahun|C|EASY|tutor1|MANUAL
+Q364|SEJ|Badan yang mengendalikan pilihan raya di Malaysia ialah...|Suruhanjaya Pilihan Raya|Jabatan Perdana Menteri|Majlis Raja-Raja|Dewan Negara|A|EASY|tutor1|MANUAL
+Q365|SEJ|Malaysia ialah salah sebuah negara pengasas ASEAN yang ditubuhkan pada tahun...|1967|1971|1957|1963|A|MEDIUM|tutor1|MANUAL
+Q366|SEJ|ASEAN ditubuhkan melalui...|Deklarasi Kuala Lumpur|Perjanjian Pangkor|Piagam PBB|Deklarasi Bangkok|D|MEDIUM|tutor1|MANUAL
+Q367|SEJ|Persekutuan Tanah Melayu menjadi anggota Pertubuhan Bangsa-Bangsa Bersatu pada tahun...|1963|1957|1945|1967|B|HARD|tutor1|MANUAL
+Q368|SEJ|Dasar Pandang ke Timur diperkenalkan oleh...|Tunku Abdul Rahman|Tun Dr. Mahathir Mohamad|Tun Hussein Onn|Tun Abdul Razak|B|MEDIUM|tutor1|MANUAL
+Q369|SEJ|Wawasan 2020 diperkenalkan pada tahun...|1971|1991|2001|1981|B|MEDIUM|tutor1|MANUAL
+Q370|SEJ|Agensi yang ditubuhkan pada tahun 1956 untuk membuka tanah rancangan bagi rakyat luar bandar ialah...|RISDA|PETRONAS|MARA|FELDA|D|MEDIUM|tutor1|MANUAL
+Q371|SEJ|Dasar Pendidikan Kebangsaan berasaskan...|Laporan Cobbold|Penyata Razak 1956|Rancangan Briggs|Perjanjian Pangkor|B|MEDIUM|tutor1|MANUAL
+Q372|SEJ|Jalur Gemilang mempunyai...|12 jalur merah dan putih|14 jalur merah dan putih|15 jalur merah dan putih|13 jalur merah dan putih|B|EASY|tutor1|MANUAL
+Q373|SEJ|Lagu kebangsaan Malaysia ialah...|Jalur Gemilang|Negaraku|Malaysia Berjaya|Tanggal 31|B|EASY|tutor1|MANUAL
+Q374|SEJ|Bunga kebangsaan Malaysia ialah...|bunga orkid|bunga mawar|bunga raya|bunga melur|C|EASY|tutor1|MANUAL
+Q375|SEJ|Pusat pentadbiran Kerajaan Persekutuan Malaysia kini terletak di...|Cyberjaya|Putrajaya|Shah Alam|Kuala Lumpur|B|EASY|tutor1|MANUAL
+Q376|SEJ|Tokoh yang digelar Bapa Kemerdekaan ialah...|Tun Hussein Onn|Tun Abdul Razak|Dato' Onn Jaafar|Tunku Abdul Rahman|D|EASY|tutor1|MANUAL
+Q377|SEJ|Tokoh yang digelar Bapa Pembangunan ialah...|Tunku Abdul Rahman|Tun Dr. Mahathir Mohamad|Tun Abdul Razak|Tun Hussein Onn|C|EASY|tutor1|MANUAL
+Q378|SEJ|Tokoh yang digelar Bapa Perpaduan ialah...|Tun Dr. Ismail|Tun Abdul Razak|Tunku Abdul Rahman|Tun Hussein Onn|D|MEDIUM|tutor1|MANUAL
+Q379|SEJ|Perang Dunia Kedua berakhir pada tahun...|1941|1939|1948|1945|D|EASY|tutor1|MANUAL
+Q380|SEJ|Prinsip ketiga Rukun Negara ialah...|Kedaulatan Undang-undang|Kepercayaan kepada Tuhan|Kesopanan dan Kesusilaan|Keluhuran Perlembagaan|D|MEDIUM|tutor1|MANUAL
+Q381|SEJ|Prinsip kelima Rukun Negara ialah...|Kedaulatan Undang-undang|Kesopanan dan Kesusilaan|Kesetiaan kepada Raja dan Negara|Keluhuran Perlembagaan|B|MEDIUM|tutor1|MANUAL
+Q382|MATH|Which of these is a prime number?|27|33|29|21|C|EASY|tutor1|MANUAL
+Q383|MATH|How many significant figures are in 0.04050?|3|6|4|5|C|MEDIUM|tutor1|MANUAL
+Q384|MATH|Round 3.4567 to 2 significant figures.|3.5|3.0|3.4|3.46|A|EASY|tutor1|MANUAL
+Q385|MATH|Express 0.000345 in standard form.|34.5 x 10^-5|3.45 x 10^-4|3.45 x 10^4|3.45 x 10^-3|B|MEDIUM|tutor1|MANUAL
+Q386|MATH|What is the value of 2 (base 10) written in base 2?|100|10|2|11|B|EASY|tutor1|MANUAL
+Q387|MATH|Which statement is TRUE?|6 is a factor of 15|7 is a factor of 30|5 is a factor of 20|4 is a factor of 18|C|EASY|tutor1|MANUAL
+Q388|MATH|The set of all elements being considered is called the...|complement|subset|empty set|universal set|D|EASY|tutor1|MANUAL
+Q389|MATH|A quadrilateral with only one pair of parallel sides is a...|rhombus|square|trapezium|rectangle|C|EASY|tutor1|MANUAL
+Q390|MATH|The sum of interior angles of a pentagon is...|180 degrees|360 degrees|720 degrees|540 degrees|D|MEDIUM|tutor1|MANUAL
+Q391|MATH|Each exterior angle of a regular hexagon is...|90 degrees|60 degrees|45 degrees|120 degrees|B|MEDIUM|tutor1|MANUAL
+Q392|MATH|The gradient of a horizontal line is...|0|1|undefined|-1|A|EASY|tutor1|MANUAL
+Q393|MATH|The y-intercept of y = 3x - 5 is...|3|-3|5|-5|D|EASY|tutor1|MANUAL
+Q394|MATH|Which graph represents y = x^2?|a straight line|a U-shaped parabola through the origin|a circle|a horizontal line|B|EASY|tutor1|MANUAL
+Q395|MATH|Which measure is most affected by an extreme value?|none of them|mode|mean|median|C|MEDIUM|tutor1|MANUAL
+Q396|MATH|The difference between the largest and smallest values in a data set is the...|mean|range|median|mode|B|EASY|tutor1|MANUAL
+Q397|MATH|The interquartile range is...|Q3 + Q1|Q3 - Q1|Q2 - Q1|maximum - minimum|B|MEDIUM|tutor1|MANUAL
+Q398|MATH|The probability of an impossible event is...|1|0|0.5|-1|B|EASY|tutor1|MANUAL
+Q399|MATH|In a matrix of order 2 x 3, there are...|6 rows|2 rows and 3 columns|5 elements|3 rows and 2 columns|B|EASY|tutor1|MANUAL
+Q400|MATH|The identity matrix of order 2 x 2 has...|1 on the main diagonal and 0 elsewhere|0 on the main diagonal|all elements 0|all elements 1|A|MEDIUM|tutor1|MANUAL
+Q401|MATH|In a network (graph theory), the number of edges joined to a vertex is its...|order|path|weight|degree|D|MEDIUM|tutor1|MANUAL
+Q402|MATH|Variation: if y varies directly as x, then...|y = k/x|y = kx|y = k + x|y = x^k only|B|EASY|tutor1|MANUAL
+Q403|MATH|Variation: if y varies inversely as x, then...|y = kx|y = kx^2|y = k - x|y = k/x|D|EASY|tutor1|MANUAL
+Q404|MATH|Insurance premium is...|the bank interest|the income tax|the amount claimed after a loss|the amount paid regularly to the insurance company|D|MEDIUM|tutor1|MANUAL
+Q405|MATH|Taxable income is...|gross salary before any relief|income after allowed reliefs and deductions|the bonus only|the tax paid|B|HARD|tutor1|MANUAL
+Q406|MATH|A savings account with compound interest earns interest on...|the principal and the accumulated interest|the interest only|the principal only|nothing|A|MEDIUM|tutor1|MANUAL
+Q407|MATH|Which statement is a mathematical statement (true or false can be decided)?|Please close the door|What a nice day!|How old are you?|7 is an odd number|D|EASY|tutor1|MANUAL
+Q408|MATH|The converse of 'If x = 2, then x^2 = 4' is...|If x^2 = 4, then x = 2|x = 2 and x^2 = 4|If x^2 is not 4, then x is not 2|If x is not 2, then x^2 is not 4|A|HARD|tutor1|MANUAL
+Q409|MATH|A bearing is measured...|anticlockwise from north|from the south|clockwise from north|clockwise from east|C|MEDIUM|tutor1|MANUAL
+Q410|MATH|The locus of points equidistant from a fixed point is a...|circle|straight line|parabola|square|A|MEDIUM|tutor1|MANUAL
+Q411|MATH|Congruent shapes have...|the same shape but different size|different shapes|only the same area|the same shape and size|D|EASY|tutor1|MANUAL
+Q412|MORAL|Mengucapkan terima kasih kepada pemandu bas sekolah menunjukkan nilai...|kebencian|berterima kasih|ketamakan|kesombongan|B|EASY|tutor1|MANUAL
+Q413|MORAL|Membantu jiran yang ditimpa banjir tanpa mengharapkan balasan menunjukkan nilai...|baik hati|bongkak|tamak|iri hati|A|EASY|tutor1|MANUAL
+Q414|MORAL|Menyiapkan kerja rumah sendiri tanpa meniru menunjukkan sikap...|berdikari|cuai|bergantung pada orang lain|malas|A|EASY|tutor1|MANUAL
+Q415|MORAL|Bangun awal dan menyiapkan tugasan sebelum tarikh akhir menunjukkan nilai...|kecuaian|kerajinan|kemalasan|keangkuhan|B|EASY|tutor1|MANUAL
+Q416|MORAL|Berbelanja mengikut keperluan dan tidak membazir menunjukkan nilai...|ketamakan|pembaziran|kesederhanaan|kemewahan|C|EASY|tutor1|MANUAL
+Q417|MORAL|Menghormati perayaan kaum lain menunjukkan nilai...|toleransi|prejudis|perkauman|kebencian|A|EASY|tutor1|MANUAL
+Q418|MORAL|Mengibarkan Jalur Gemilang pada bulan kemerdekaan menunjukkan semangat...|perkauman|patriotisme|materialisme|individualisme|B|EASY|tutor1|MANUAL
+Q419|MORAL|Bercakap dengan sopan kepada orang yang lebih tua menunjukkan nilai...|hormat|kasar|biadab|sombong|A|EASY|tutor1|MANUAL
+Q420|MORAL|Memberi tempat duduk kepada warga emas dalam bas menunjukkan nilai...|kebencian|mementingkan diri|keangkuhan|hemah tinggi|D|EASY|tutor1|MANUAL
+Q421|MORAL|Membahagikan tugas kumpulan secara adil kepada semua ahli menunjukkan nilai...|keadilan|kemalasan|pilih kasih|ketamakan|A|EASY|tutor1|MANUAL
+Q422|MORAL|Menegur rakan yang melakukan kesalahan dengan cara yang baik memerlukan nilai...|kesombongan|kebencian|ketakutan|keberanian|D|MEDIUM|tutor1|MANUAL
+Q423|MORAL|Membuat keputusan selepas menimbang baik dan buruk sesuatu tindakan menunjukkan sikap...|terburu-buru|emosional|rasional|cuai|C|MEDIUM|tutor1|MANUAL
+Q424|MORAL|Mengaku kesilapan dan meminta maaf menunjukkan nilai...|penipuan|kejujuran dan rendah hati|keangkuhan|dendam|B|EASY|tutor1|MANUAL
+Q425|MORAL|Menjaga kebersihan tandas awam selepas menggunakannya menunjukkan sikap...|vandalisme|mementingkan diri|bertanggungjawab|cuai|C|EASY|tutor1|MANUAL
+Q426|MORAL|Merosakkan kemudahan awam seperti telefon awam ialah perbuatan...|vandalisme|amal jariah|kerjasama|gotong-royong|A|EASY|tutor1|MANUAL
+Q427|MORAL|Menjimatkan penggunaan air dan elektrik di rumah ialah tanggungjawab terhadap...|negara asing|alam sekitar dan keluarga|syarikat swasta sahaja|diri sendiri sahaja|B|EASY|tutor1|MANUAL
+Q428|MORAL|Membuang sampah ke dalam sungai akan menyebabkan...|pencemaran air|udara lebih bersih|ikan bertambah|banjir berkurang|A|EASY|tutor1|MANUAL
+Q429|MORAL|Amalan 3R dalam penjagaan alam sekitar ialah...|rehat, rekreasi, rawat|kurangkan, guna semula, kitar semula|rumah, ruang, rakan|rajin, rapi, ringkas|B|EASY|tutor1|MANUAL
+Q430|MORAL|Menanam pokok di kawasan sekolah ialah contoh sikap...|membazir masa|mencemar alam|menyayangi alam sekitar|mementingkan diri|C|EASY|tutor1|MANUAL
+Q431|MORAL|Menjaga maruah keluarga dengan menjauhi gejala negatif menunjukkan sikap...|bergantung kepada orang lain|tidak peduli|memberontak|bertanggungjawab terhadap keluarga|D|MEDIUM|tutor1|MANUAL
+Q432|MORAL|Meluangkan masa bersama keluarga pada hujung minggu dapat...|mengeratkan hubungan kekeluargaan|menimbulkan konflik|membazir wang|merenggangkan hubungan|A|EASY|tutor1|MANUAL
+Q433|MORAL|Menjaga ibu bapa yang sudah tua ialah tanggungjawab...|jiran|kerajaan sahaja|guru|anak|D|EASY|tutor1|MANUAL
+Q434|MORAL|Mendengar nasihat ibu bapa menunjukkan nilai...|degil|ego|hormat|biadab|C|EASY|tutor1|MANUAL
+Q435|MORAL|Adik-beradik yang saling membantu menunjukkan nilai...|kasih sayang|persaingan tidak sihat|iri hati|dendam|A|EASY|tutor1|MANUAL
+Q436|MORAL|Menziarahi jiran yang sakit menunjukkan nilai...|tidak peduli|cemburu|sombong|prihatin|D|EASY|tutor1|MANUAL
+Q437|MORAL|Konsep 'kejiranan' menekankan hubungan baik antara...|pelancong asing|syarikat besar|jiran tetangga|negara jiran sahaja|C|EASY|tutor1|MANUAL
+Q438|MORAL|Bertolak ansur ketika berlaku perselisihan faham dengan jiran dapat...|menambah dendam|memutuskan hubungan|mengelakkan konflik|memburukkan keadaan|C|EASY|tutor1|MANUAL
+Q439|MORAL|Menyertai Rukun Tetangga dapat...|menimbulkan persaingan|mengeratkan hubungan dan menjaga keselamatan kawasan kediaman|mengasingkan diri|membazir wang|B|MEDIUM|tutor1|MANUAL
+Q440|MORAL|Seorang pelajar menjumpai telefon bimbit di kantin. Tindakan paling wajar ialah...|membiarkannya|menjualnya|menyimpannya sendiri|menyerahkannya kepada guru atau pihak sekolah|D|EASY|tutor1|MANUAL
+Q441|MORAL|Kawan anda mengajak anda ponteng sekolah. Tindakan paling wajar ialah...|melaporkan dengan cara mengejek|berdiam diri dan ikut serta|menolak dengan baik dan menasihatinya|mengikutnya|C|EASY|tutor1|MANUAL
+Q442|MORAL|Anda ternampak seorang murid jatuh dari basikal. Tindakan paling wajar ialah...|berlalu pergi|membantunya dan mendapatkan pertolongan jika perlu|merakam video dan memuat naik ke media sosial|mentertawakannya|B|EASY|tutor1|MANUAL
+Q443|MORAL|Anda menerima mesej berantai yang belum disahkan kebenarannya. Tindakan paling wajar ialah...|tidak menyebarkannya sebelum menyemak kesahihannya|mengubah isinya|menambah cerita|menyebarkan kepada semua kenalan|A|MEDIUM|tutor1|MANUAL
+Q444|MORAL|Etika penggunaan media sosial yang baik ialah...|menggunakan bahasa kesat|menghormati privasi dan perasaan orang lain|memuat naik gambar orang tanpa izin|menyebarkan fitnah|B|EASY|tutor1|MANUAL
+Q445|MORAL|Memuat turun bahan berhak cipta secara haram bertentangan dengan nilai...|kerajinan|kejujuran dan menghormati hak orang lain|patriotisme|kesederhanaan|B|MEDIUM|tutor1|MANUAL
+Q446|MORAL|Berkongsi kata laluan akaun dengan orang yang tidak dikenali boleh menyebabkan...|akaun lebih selamat|internet lebih laju|akaun dicerobohi|markah peperiksaan meningkat|C|EASY|tutor1|MANUAL
+Q447|MORAL|Buli siber ialah...|membeli-belah dalam talian|bermain permainan dalam talian|perbuatan menyakiti atau mengugut orang lain melalui internet|belajar dalam talian|C|EASY|tutor1|MANUAL
+Q448|MORAL|Hak asasi kanak-kanak termasuk hak untuk...|tidak dilindungi|berkahwin awal|mendapat pendidikan|bekerja di kilang|C|EASY|tutor1|MANUAL
+Q449|MORAL|Menghormati hak orang lain bermaksud...|mengabaikan pendapat orang|tidak mengganggu kebebasan dan harta orang lain|memaksa orang mengikut kehendak kita|mengambil barang orang tanpa izin|B|EASY|tutor1|MANUAL
+Q450|MORAL|Pengguna yang bijak akan...|membandingkan harga dan kualiti sebelum membeli|membeli tanpa berfikir|membeli barang tiruan|mengabaikan tarikh luput|A|EASY|tutor1|MANUAL
+Q451|MORAL|Membayar cukai ialah tanggungjawab warganegara untuk...|menyusahkan diri|menambah hutang|membantu pembangunan negara|menyokong negara asing|C|MEDIUM|tutor1|MANUAL
+Q452|MORAL|Mematuhi peraturan sekolah menunjukkan sikap...|berdisiplin|cuai|malas|memberontak|A|EASY|tutor1|MANUAL
+Q453|MORAL|Memakai tali pinggang keledar semasa berada di dalam kereta menunjukkan sikap...|membuang masa|mementingkan keselamatan dan mematuhi undang-undang|sombong|takut|B|EASY|tutor1|MANUAL
+Q454|MORAL|Menunggang motosikal tanpa lesen ialah perbuatan yang...|melanggar undang-undang dan membahayakan diri|tidak memberi kesan|digalakkan|menjimatkan wang secara sah|A|EASY|tutor1|MANUAL
+Q455|MORAL|Menghormati lagu Negaraku semasa dimainkan menunjukkan semangat...|patriotisme|materialisme|perkauman|individualisme|A|EASY|tutor1|MANUAL
+Q456|MORAL|Sikap yang perlu ada untuk mengekalkan perpaduan dalam masyarakat majmuk ialah...|prasangka buruk|mengutamakan kaum sendiri sahaja|menghina budaya lain|saling menghormati dan bertolak ansur|D|EASY|tutor1|MANUAL
+Q457|MORAL|Rumah terbuka semasa hari perayaan dapat...|membazir masa sahaja|menimbulkan perbalahan|mengeratkan hubungan antara kaum|mengasingkan masyarakat|C|EASY|tutor1|MANUAL
+Q458|MORAL|Prinsip Rukun Negara yang menekankan bahawa semua orang mesti patuh kepada undang-undang ialah...|Kesopanan dan Kesusilaan|Kedaulatan Undang-undang|Kepercayaan kepada Tuhan|Kesetiaan kepada Raja dan Negara|B|MEDIUM|tutor1|MANUAL
+Q459|MORAL|Prinsip Rukun Negara yang menekankan tingkah laku yang sopan ialah...|Kesopanan dan Kesusilaan|Kepercayaan kepada Tuhan|Keluhuran Perlembagaan|Kedaulatan Undang-undang|A|EASY|tutor1|MANUAL
+Q460|MORAL|Seorang ketua yang baik perlu...|pilih kasih|memaksa ahli mengikut kehendaknya|adil, amanah dan mendengar pendapat ahli|mementingkan diri|C|EASY|tutor1|MANUAL
+Q461|MORAL|Menjalankan amanah yang diberikan dengan sebaik-baiknya menunjukkan nilai...|cuai|amanah|malas|khianat|B|EASY|tutor1|MANUAL
+Q462|MORAL|Menunaikan janji yang dibuat menunjukkan nilai...|keangkuhan|kemalasan|penipuan|amanah dan jujur|D|EASY|tutor1|MANUAL
+Q463|MORAL|Menghargai masa dengan merancang jadual belajar menunjukkan sikap...|bergantung|membuang masa|berdisiplin|cuai|C|EASY|tutor1|MANUAL
+Q464|MORAL|Menjaga kesihatan diri dengan bersenam dan makan secara seimbang ialah tanggungjawab terhadap...|syarikat|jiran sahaja|negara asing|diri sendiri|D|EASY|tutor1|MANUAL
+Q465|MORAL|Menjauhi dadah, rokok dan vape menunjukkan sikap...|ingin mencuba|ikut-ikutan|tidak peduli|menyayangi diri|D|EASY|tutor1|MANUAL
+Q466|MORAL|Menghadapi kegagalan dengan tabah dan terus berusaha menunjukkan nilai...|putus asa|dendam|malas|ketabahan|D|EASY|tutor1|MANUAL
+Q467|MORAL|Seseorang yang mempunyai harga diri akan...|menipu untuk kepentingan diri|menjaga maruah dan tingkah lakunya|melakukan apa sahaja untuk populariti|merendahkan orang lain|B|MEDIUM|tutor1|MANUAL
+Q468|MORAL|Bersyukur atas apa yang dimiliki menunjukkan nilai...|iri hati|ketamakan|kesombongan|kepercayaan kepada Tuhan dan berterima kasih|D|MEDIUM|tutor1|MANUAL
+Q469|MORAL|Menggunakan kemudahan awam dengan berhemah menunjukkan rasa tanggungjawab terhadap...|masyarakat|diri sendiri sahaja|haiwan sahaja|negara asing|A|EASY|tutor1|MANUAL
+Q470|MORAL|Menderma darah ialah contoh nilai...|keangkuhan|kemanusiaan|ketamakan|kebencian|B|EASY|tutor1|MANUAL
+Q471|MORAL|Menjadi sukarelawan semasa bencana alam menunjukkan nilai...|kemanusiaan dan kerjasama|keangkuhan|kepentingan diri|ketakutan|A|EASY|tutor1|MANUAL
+Q472|MORAL|Konsep 'kesukarelaan' bermaksud...|bekerja sambilan|bekerja untuk gaji yang tinggi|bekerja secara paksa|melakukan kerja kebajikan secara rela hati tanpa mengharapkan bayaran|D|EASY|tutor1|MANUAL
+Q473|MORAL|Menghormati pendapat rakan walaupun berbeza menunjukkan sikap...|terbuka dan bertolak ansur|prasangka|ego|degil|A|EASY|tutor1|MANUAL
+Q474|MORAL|Prasangka buruk terhadap kaum lain boleh...|menambah keharmonian|menjejaskan perpaduan|mengeratkan hubungan|meningkatkan kerjasama|B|EASY|tutor1|MANUAL
+Q475|MORAL|Menyebarkan berita palsu tentang kaum atau agama lain boleh...|menambah ilmu|mengancam keharmonian negara|meningkatkan ekonomi|menyatukan rakyat|B|EASY|tutor1|MANUAL
+Q476|MORAL|Seorang murid membantu rakan yang lemah dalam pelajaran. Nilai yang ditunjukkan ialah...|kerjasama dan baik hati|sombong|persaingan tidak sihat|dengki|A|EASY|tutor1|MANUAL
+Q477|MORAL|Memulangkan wang baki yang berlebihan kepada penjual menunjukkan nilai...|kecuaian|kejujuran|kecurangan|ketamakan|B|EASY|tutor1|MANUAL
+Q478|MORAL|Menghormati guru di dalam dan di luar kelas menunjukkan nilai...|biadab|hormat|sombong|kasar|B|EASY|tutor1|MANUAL
+Q479|MORAL|Mengutamakan kepentingan negara melebihi kepentingan diri menunjukkan semangat...|patriotisme|materialisme|perkauman|individualisme|A|MEDIUM|tutor1|MANUAL
+Q480|MORAL|Kemampanan alam sekitar bermaksud...|menggunakan sumber alam secara bijak agar kekal untuk generasi akan datang|menggunakan semua sumber dengan segera|menebang hutan sepenuhnya|membiarkan sampah terkumpul|A|MEDIUM|tutor1|MANUAL
+Q481|MORAL|Pembakaran terbuka boleh menyebabkan...|udara lebih segar|tanah lebih subur tanpa kesan buruk|jerebu dan pencemaran udara|air lebih bersih|C|EASY|tutor1|MANUAL
+Q482|MORAL|Menghormati privasi orang lain bermaksud...|mengintip jiran|mengambil gambar orang tanpa izin|tidak membaca mesej atau barang peribadi orang lain tanpa izin|menyebarkan rahsia rakan|C|EASY|tutor1|MANUAL
+Q483|MORAL|Sikap yang wajar apabila menang dalam pertandingan ialah...|mengejek pihak lawan|bersyukur dan tidak menghina pihak lawan|meninggalkan pasukan|berbangga secara berlebihan|B|EASY|tutor1|MANUAL
+Q484|MORAL|Sikap yang wajar apabila kalah dalam pertandingan ialah...|menerima keputusan dengan hati terbuka|merosakkan peralatan|menyalahkan rakan sepasukan|marah kepada pengadil|A|EASY|tutor1|MANUAL
+Q485|MORAL|Menggunakan bahasa yang sopan semasa berkomunikasi menunjukkan nilai...|hemah tinggi|keangkuhan|kebiadaban|kemalasan|A|EASY|tutor1|MANUAL
+Q486|MORAL|Memberi sumbangan kepada rumah anak yatim menunjukkan nilai...|pembaziran|ketamakan|kebencian|baik hati dan prihatin|D|EASY|tutor1|MANUAL
+Q487|MORAL|Seseorang yang berintegriti akan...|mengikut kawan secara membuta tuli|menipu jika menguntungkan|tetap jujur walaupun tiada orang yang melihat|jujur hanya apabila diperhatikan|C|MEDIUM|tutor1|MANUAL
+Q488|MORAL|Rasuah ialah perbuatan yang...|menunjukkan kemurahan hati|membantu pembangunan negara|merosakkan integriti dan melanggar undang-undang|dibenarkan jika jumlahnya kecil|C|EASY|tutor1|MANUAL
+Q489|MORAL|Badan yang bertanggungjawab membanteras rasuah di Malaysia ialah...|Majlis Raja-Raja|Jabatan Kebajikan Masyarakat|Suruhanjaya Pencegahan Rasuah Malaysia (SPRM)|Suruhanjaya Pilihan Raya|C|MEDIUM|tutor1|MANUAL
+Q490|MORAL|Mengambil hak orang lain tanpa izin bertentangan dengan nilai...|keadilan dan kejujuran|kesederhanaan|kerjasama|kerajinan|A|EASY|tutor1|MANUAL
+Q491|MORAL|Seseorang yang bersikap rasional akan...|bertindak mengikut emosi|membuat keputusan terburu-buru|berfikir secara logik sebelum bertindak|mengikut kawan tanpa berfikir|C|EASY|tutor1|MANUAL
+Q492|MORAL|Mendengar dengan teliti ketika orang lain bercakap menunjukkan sikap...|tidak peduli|biadab|menghormati|sombong|C|EASY|tutor1|MANUAL
+Q493|MORAL|Kerjasama antara ibu bapa dan guru penting untuk...|kemajuan dan kesejahteraan murid|menghukum murid|menambah beban kerja|menimbulkan konflik|A|EASY|tutor1|MANUAL
+Q494|MORAL|Melindungi haiwan daripada didera menunjukkan nilai...|kekejaman|kasih sayang terhadap makhluk|ketamakan|tidak peduli|B|EASY|tutor1|MANUAL
+Q495|MORAL|Menepati masa ketika menghadiri kelas menunjukkan nilai...|kecuaian|kemalasan|kesombongan|menghargai masa dan berdisiplin|D|EASY|tutor1|MANUAL
+Q496|MORAL|Menghargai jasa guru pada Hari Guru menunjukkan nilai...|iri hati|berterima kasih|ketamakan|kebencian|B|EASY|tutor1|MANUAL
+Q497|MORAL|Menyelesaikan perselisihan dengan berbincang secara baik menunjukkan sikap...|ego|pendendam|ganas|rasional dan bertolak ansur|D|EASY|tutor1|MANUAL
+Q498|MORAL|Menolak ajakan rakan untuk menghisap vape menunjukkan...|ketakutan|keberanian mempertahankan prinsip diri|kelemahan|ikut-ikutan|B|MEDIUM|tutor1|MANUAL
+Q499|MORAL|Mengembalikan buku perpustakaan tepat pada masanya menunjukkan sikap...|cuai|malas|bertanggungjawab|tamak|C|EASY|tutor1|MANUAL
+Q500|MORAL|Tidak mengejek rakan yang kurang upaya menunjukkan nilai...|kesombongan|hormat dan kasih sayang|kebencian|prejudis|B|EASY|tutor1|MANUAL
+Q501|MORAL|Menggunakan produk tempatan dapat membantu...|ekonomi negara|pencemaran|pembaziran|negara asing sahaja|A|MEDIUM|tutor1|MANUAL
+Q502|MORAL|Mematikan lampu dan kipas apabila keluar dari kelas menunjukkan sikap...|tidak peduli|membazir|berjimat cermat|cuai|C|EASY|tutor1|MANUAL
+Q503|MORAL|Memberi pendapat secara sopan dalam mesyuarat menunjukkan nilai...|kesombongan|hemah tinggi dan keberanian|kebiadaban|ketakutan|B|MEDIUM|tutor1|MANUAL
+Q504|MORAL|Mendoakan kesejahteraan ibu bapa menunjukkan nilai...|dendam|ketamakan|kasih sayang dan kepercayaan kepada Tuhan|kesombongan|C|EASY|tutor1|MANUAL
+Q505|ADDMATH|A relation in which each object has exactly one image is a...|matrix|function|set|many-to-many relation|B|EASY|tutor1|MANUAL
+Q506|ADDMATH|The inverse function f^-1 exists only if f is...|constant|one-to-one|undefined|many-to-one|B|MEDIUM|tutor1|MANUAL
+Q507|ADDMATH|If the discriminant b^2 - 4ac is negative, the quadratic equation has...|one root of zero|two different real roots|two equal roots|no real roots|D|EASY|tutor1|MANUAL
+Q508|ADDMATH|If the discriminant b^2 - 4ac is positive, the quadratic equation has...|infinitely many roots|two equal roots|two different real roots|no real roots|C|EASY|tutor1|MANUAL
+Q509|ADDMATH|The graph of f(x) = ax^2 + bx + c with a < 0 has a...|maximum point|minimum point|straight line shape|vertical asymptote|A|MEDIUM|tutor1|MANUAL
+Q510|ADDMATH|log_a 1 is equal to...|0|a|1|undefined|A|EASY|tutor1|MANUAL
+Q511|ADDMATH|log_a a is equal to...|1|a|0|a^2|A|EASY|tutor1|MANUAL
+Q512|ADDMATH|log_a (xy) is equal to...|log_a x times log_a y|log_a x - log_a y|x log_a y|log_a x + log_a y|D|EASY|tutor1|MANUAL
+Q513|ADDMATH|log_a (x^n) is equal to...|x log_a n|log_a n + log_a x|n log_a x|(log_a x)^n|C|MEDIUM|tutor1|MANUAL
+Q514|ADDMATH|a^0 is equal to (a not zero)...|a|undefined|0|1|D|EASY|tutor1|MANUAL
+Q515|ADDMATH|The derivative of a constant is...|undefined|the constant|0|1|C|EASY|tutor1|MANUAL
+Q516|ADDMATH|At a stationary point, dy/dx is...|1|undefined always|0|negative|C|EASY|tutor1|MANUAL
+Q517|ADDMATH|If d2y/dx2 > 0 at a stationary point, the point is a...|point of inflection always|y-intercept|minimum point|maximum point|C|MEDIUM|tutor1|MANUAL
+Q518|ADDMATH|Integration is the reverse process of...|differentiation|multiplication|factorisation|expansion|A|EASY|tutor1|MANUAL
+Q519|ADDMATH|The definite integral of a curve between two limits gives the...|y-intercept|area under the curve|gradient|turning point|B|MEDIUM|tutor1|MANUAL
+Q520|ADDMATH|In linear law, a non-linear relation is reduced to the form...|Y = mX + c|xy = k|y = ax^2 + bx + c|y = a^x|A|MEDIUM|tutor1|MANUAL
+Q521|ADDMATH|The magnitude of vector (3, 4) is...|7|1|12|5|D|EASY|tutor1|MANUAL
+Q522|ADDMATH|Two vectors are parallel if one is a...|scalar multiple of the other|zero vector always|perpendicular to the other|unit vector always|A|MEDIUM|tutor1|MANUAL
+Q523|ADDMATH|1 radian is approximately...|90 degrees|57.3 degrees|180 degrees|3.14 degrees|B|MEDIUM|tutor1|MANUAL
+Q524|ADDMATH|The length of an arc is given by...|s = r times theta (theta in radians)|s = 2 pi r|s = pi r^2|s = r^2 theta|A|EASY|tutor1|MANUAL
+Q525|ADDMATH|sin^2 x + cos^2 x is equal to...|tan x|2|1|0|C|EASY|tutor1|MANUAL
+Q526|ADDMATH|tan x is equal to...|cos x / sin x|1 / sin x|sin x / cos x|sin x times cos x|C|EASY|tutor1|MANUAL
+Q527|ADDMATH|The number of ways to arrange n different objects in a row is...|n^2|2n|n|n!|D|EASY|tutor1|MANUAL
+Q528|ADDMATH|The number of combinations of 5 objects chosen 2 at a time is...|7|10|25|20|B|MEDIUM|tutor1|MANUAL
+Q529|ADDMATH|In a binomial distribution, p + q equals...|0|p times q|1|n|C|EASY|tutor1|MANUAL
+Q530|ADDMATH|The normal distribution curve is...|a straight line|bell-shaped and symmetrical about the mean|U-shaped|skewed to the right always|B|MEDIUM|tutor1|MANUAL
+Q531|ADDMATH|For the standard normal distribution, the mean and standard deviation are...|1 and 0|1 and 1|0 and 1|0 and 0|C|MEDIUM|tutor1|MANUAL
+Q532|ADDMATH|Index numbers are used to...|solve quadratic equations|draw circles|compare changes in quantity or price over time|find vectors|C|MEDIUM|tutor1|MANUAL
+Q533|ADDMATH|In linear programming, the region satisfying all constraints is called the...|boundary point|objective function|optimal line|feasible region|D|MEDIUM|tutor1|MANUAL
+Q534|ADDMATH|Displacement of a particle is zero when the particle...|returns to its starting point|stops moving|accelerates|has maximum speed|A|MEDIUM|tutor1|MANUAL
+Q535|PHY|Which of these is a base quantity?|mass|energy|force|velocity|A|EASY|tutor1|MANUAL
+Q536|PHY|Which of these is a derived quantity?|mass|time|length|velocity|D|EASY|tutor1|MANUAL
+Q537|PHY|What is the SI unit of power?|watt|pascal|newton|joule|A|EASY|tutor1|MANUAL
+Q538|PHY|What is the SI unit of pressure?|joule|watt|pascal|newton|C|EASY|tutor1|MANUAL
+Q539|PHY|What is the SI unit of energy?|joule|volt|ampere|watt|A|EASY|tutor1|MANUAL
+Q540|PHY|Which instrument measures small diameters such as a wire most accurately?|measuring tape|metre rule|micrometer screw gauge|ruler|C|EASY|tutor1|MANUAL
+Q541|PHY|Inertia of an object depends on its...|shape|colour|mass|temperature|C|EASY|tutor1|MANUAL
+Q542|PHY|Wearing a seat belt reduces injury because of...|buoyancy|resonance|refraction|inertia|D|MEDIUM|tutor1|MANUAL
+Q543|PHY|Crumple zones in cars reduce impact force by...|increasing the time of collision|increasing the mass|decreasing the time of collision|reducing friction|A|MEDIUM|tutor1|MANUAL
+Q544|PHY|The principle of conservation of momentum states that, without external force, total momentum...|stays constant|always decreases|always increases|becomes zero|A|MEDIUM|tutor1|MANUAL
+Q545|PHY|Gravitational field strength on the Earth's surface is about...|9.81 N/kg|0.98 N/kg|1 N/kg|98.1 N/kg|A|EASY|tutor1|MANUAL
+Q546|PHY|An object in free fall has an acceleration of about...|98 m/s^2|0 m/s^2|1 m/s^2|9.81 m/s^2|D|EASY|tutor1|MANUAL
+Q547|PHY|The gradient of a velocity-time graph gives the...|force|displacement|speed|acceleration|D|MEDIUM|tutor1|MANUAL
+Q548|PHY|The area under a velocity-time graph gives the...|mass|force|acceleration|displacement|D|MEDIUM|tutor1|MANUAL
+Q549|PHY|Hooke's law states that the extension of a spring is directly proportional to the...|mass of the spring|force applied, within the elastic limit|temperature|length of the spring always|B|MEDIUM|tutor1|MANUAL
+Q550|PHY|Atmospheric pressure decreases as...|altitude increases|air gets denser|depth increases|temperature falls|A|EASY|tutor1|MANUAL
+Q551|PHY|Pascal's principle is used in...|thermometers|lenses|hydraulic brakes|fuses|C|MEDIUM|tutor1|MANUAL
+Q552|PHY|Archimedes' principle explains why...|ships float|sound echoes|magnets attract iron|light bends|A|EASY|tutor1|MANUAL
+Q553|PHY|Bernoulli's principle explains the...|working of a fuse|reflection of light|expansion of metals|lift on an aeroplane wing|D|MEDIUM|tutor1|MANUAL
+Q554|PHY|Heat flows from a hotter object to a colder one until they reach...|zero temperature|thermal equilibrium|melting point|boiling point|B|EASY|tutor1|MANUAL
+Q555|PHY|The heat absorbed during a change of state without a change in temperature is called...|radiation|kinetic energy|specific heat capacity|latent heat|D|MEDIUM|tutor1|MANUAL
+Q556|PHY|Boyle's law relates the pressure and volume of a gas at constant...|mass only|pressure|temperature|volume|C|MEDIUM|tutor1|MANUAL
+Q557|PHY|Absolute zero is...|-100 degrees C|100 K|0 K, about -273 degrees C|0 degrees C|C|MEDIUM|tutor1|MANUAL
+Q558|PHY|Sound waves are...|longitudinal waves|transverse waves|electromagnetic waves|not waves|A|EASY|tutor1|MANUAL
+Q559|PHY|Light waves are...|sound waves|transverse waves|mechanical waves only|longitudinal waves|B|EASY|tutor1|MANUAL
+Q560|PHY|The bending of waves around an obstacle is called...|interference|reflection|refraction|diffraction|D|MEDIUM|tutor1|MANUAL
+Q561|PHY|Total internal reflection is used in...|thermometers|fuses|optical fibres|loudspeakers|C|MEDIUM|tutor1|MANUAL
+Q562|PHY|A convex lens is also called a...|diverging lens|converging lens|prism|plane mirror|B|EASY|tutor1|MANUAL
+Q563|PHY|Which electromagnetic wave has the shortest wavelength?|radio waves|gamma rays|microwaves|visible light|B|MEDIUM|tutor1|MANUAL
+Q564|PHY|Which electromagnetic wave is used in TV remote controls?|gamma rays|X-rays|ultraviolet|infrared|D|MEDIUM|tutor1|MANUAL
+Q565|PHY|The unit of electric charge is the...|ohm|ampere|coulomb|volt|C|EASY|tutor1|MANUAL
+Q566|PHY|An ammeter is connected in...|parallel|series|any position|across the battery only|B|EASY|tutor1|MANUAL
+Q567|PHY|A voltmeter is connected in...|any position|in the main wire only|parallel|series|C|EASY|tutor1|MANUAL
+Q568|PHY|A fuse protects a circuit by...|reducing resistance|storing charge|increasing the voltage|melting when the current is too high|D|EASY|tutor1|MANUAL
+Q569|PHY|The resistance of a wire increases when its...|length increases|cross-sectional area increases|temperature decreases|length decreases|A|MEDIUM|tutor1|MANUAL
+Q570|PHY|Fleming's left-hand rule is used to find the direction of the...|sound wave|force on a current-carrying conductor in a magnetic field|light ray|induced current in a generator|B|HARD|tutor1|MANUAL
+Q571|PHY|A transformer works only with...|batteries|direct current|static charge|alternating current|D|MEDIUM|tutor1|MANUAL
+Q572|PHY|A step-up transformer...|increases the voltage|stores energy|changes AC to DC|decreases the voltage|A|MEDIUM|tutor1|MANUAL
+Q573|PHY|Electromagnetic induction was discovered by...|Galileo Galilei|Michael Faraday|Albert Einstein|Isaac Newton|B|MEDIUM|tutor1|MANUAL
+Q574|PHY|A diode allows current to flow...|only when it is dark|in one direction only|without any voltage|in both directions equally|B|MEDIUM|tutor1|MANUAL
+Q575|PHY|Half-life is the time taken for...|the mass to double|all nuclei to decay|the energy to be lost|half of the radioactive nuclei to decay|D|MEDIUM|tutor1|MANUAL
+Q576|PHY|Which radiation is the most penetrating?|gamma|beta|alpha|infrared|A|EASY|tutor1|MANUAL
+Q577|PHY|Nuclear fission is the...|decay of light|burning of coal|splitting of a heavy nucleus into smaller nuclei|joining of light nuclei|C|MEDIUM|tutor1|MANUAL
+Q578|PHY|The energy of a photon is proportional to its...|frequency|mass|wavelength|speed|A|HARD|tutor1|MANUAL
+Q579|CHEM|The nucleon number of an atom is the total number of...|protons and electrons|protons and neutrons|electrons only|neutrons only|B|EASY|tutor1|MANUAL
+Q580|CHEM|Isotopes are atoms of the same element with different numbers of...|protons|shells only|neutrons|electrons|C|EASY|tutor1|MANUAL
+Q581|CHEM|Which subatomic particle has a negative charge?|nucleus|proton|neutron|electron|D|EASY|tutor1|MANUAL
+Q582|CHEM|Which subatomic particle has no charge?|electron|proton|ion|neutron|D|EASY|tutor1|MANUAL
+Q583|CHEM|The Periodic Table arranges elements in order of increasing...|nucleon number only|proton number|mass of compounds|melting point|B|EASY|tutor1|MANUAL
+Q584|CHEM|Group 1 elements are called...|halogens|noble gases|transition elements|alkali metals|D|EASY|tutor1|MANUAL
+Q585|CHEM|Group 17 elements are called...|noble gases|halogens|metalloids|alkali metals|B|EASY|tutor1|MANUAL
+Q586|CHEM|Going down Group 1, reactivity...|increases|decreases|stays the same|becomes zero|A|MEDIUM|tutor1|MANUAL
+Q587|CHEM|Going down Group 17, reactivity...|decreases|doubles|increases|stays the same|A|MEDIUM|tutor1|MANUAL
+Q588|CHEM|Transition elements usually form...|coloured compounds|no compounds|only white compounds|only gases|A|MEDIUM|tutor1|MANUAL
+Q589|CHEM|A covalent bond is formed by...|sharing protons|transferring electrons|losing neutrons|sharing electrons|D|EASY|tutor1|MANUAL
+Q590|CHEM|An ionic bond is formed by...|sharing neutrons|sharing electrons|transferring electrons|attracting molecules|C|EASY|tutor1|MANUAL
+Q591|CHEM|Ionic compounds conduct electricity when...|molten or dissolved in water|cooled|solid|dry powder|A|MEDIUM|tutor1|MANUAL
+Q592|CHEM|Covalent compounds generally have...|ionic lattices|low melting and boiling points|very high melting points always|high electrical conductivity|B|MEDIUM|tutor1|MANUAL
+Q593|CHEM|An acid is a substance that ionises in water to produce...|hydroxide ions (OH-)|oxide ions|hydrogen ions (H+)|sodium ions|C|EASY|tutor1|MANUAL
+Q594|CHEM|An alkali ionises in water to produce...|hydroxide ions (OH-)|hydrogen ions (H+)|chloride ions|sulphate ions|A|EASY|tutor1|MANUAL
+Q595|CHEM|Acid + base produces...|salt and water|metal and oxygen|hydrogen and oxygen|carbon dioxide only|A|EASY|tutor1|MANUAL
+Q596|CHEM|Acid + metal carbonate produces salt, water and...|carbon dioxide|chlorine|hydrogen|oxygen|A|EASY|tutor1|MANUAL
+Q597|CHEM|Which indicator turns pink in alkali?|litmus in acid|universal indicator in neutral|phenolphthalein|methyl orange|C|MEDIUM|tutor1|MANUAL
+Q598|CHEM|Which salt is insoluble in water?|sodium chloride|barium sulphate|potassium nitrate|ammonium chloride|B|HARD|tutor1|MANUAL
+Q599|CHEM|All nitrate salts are...|insoluble in water|soluble in water|explosive|coloured|B|MEDIUM|tutor1|MANUAL
+Q600|CHEM|The gas that turns limewater chalky is...|oxygen|ammonia|hydrogen|carbon dioxide|D|EASY|tutor1|MANUAL
+Q601|CHEM|The gas that 'pops' with a lighted splint is...|hydrogen|oxygen|carbon dioxide|chlorine|A|EASY|tutor1|MANUAL
+Q602|CHEM|The gas that relights a glowing splint is...|oxygen|hydrogen|carbon dioxide|nitrogen|A|EASY|tutor1|MANUAL
+Q603|CHEM|Reduction in terms of oxygen is...|gain of protons|gain of oxygen|loss of oxygen|loss of hydrogen|C|MEDIUM|tutor1|MANUAL
+Q604|CHEM|An oxidising agent...|accepts electrons|is always oxidised|is always a metal|donates electrons|A|HARD|tutor1|MANUAL
+Q605|CHEM|Rusting of iron requires...|oxygen only|water only|water and oxygen|salt only|C|EASY|tutor1|MANUAL
+Q606|CHEM|Galvanising protects iron by coating it with...|zinc|tin only|copper|lead|A|MEDIUM|tutor1|MANUAL
+Q607|CHEM|In electrolysis, the electrode connected to the positive terminal is the...|anode|cathode|salt bridge|electrolyte|A|EASY|tutor1|MANUAL
+Q608|CHEM|In electrolysis, cations move to the...|cathode|beaker wall|salt bridge|anode|A|MEDIUM|tutor1|MANUAL
+Q609|CHEM|Increasing temperature increases reaction rate because particles...|move faster and collide more often with enough energy|stop moving|lose mass|become larger|A|MEDIUM|tutor1|MANUAL
+Q610|CHEM|A catalyst speeds up a reaction by...|increasing concentration|being used up|raising the temperature|lowering the activation energy|D|MEDIUM|tutor1|MANUAL
+Q611|CHEM|Powdered marble reacts faster than marble chips because it has a...|lower concentration|higher mass|larger total surface area|lower temperature|C|EASY|tutor1|MANUAL
+Q612|CHEM|The general formula of alkanes is...|CnH2n+1OH|CnH2n-2|CnH2n+2|CnH2n|C|MEDIUM|tutor1|MANUAL
+Q613|CHEM|The general formula of alkenes is...|CnH2n-2|CnH2n+1COOH|CnH2n+2|CnH2n|D|MEDIUM|tutor1|MANUAL
+Q614|CHEM|Bromine water is decolourised by...|alkenes|noble gases|alkanes|water|A|MEDIUM|tutor1|MANUAL
+Q615|CHEM|The functional group of alcohols is...|hydroxyl (-OH)|carbon-carbon double bond|ester (-COO-)|carboxyl (-COOH)|A|MEDIUM|tutor1|MANUAL
+Q616|CHEM|An alcohol reacts with a carboxylic acid to form an...|alkene|alkane|salt|ester|D|HARD|tutor1|MANUAL
+Q617|CHEM|Ethanol can be produced by the fermentation of...|ethane|petrol|glucose using yeast|methane|C|MEDIUM|tutor1|MANUAL
+Q618|CHEM|Soap is made by heating fats with...|sodium hydroxide|hydrochloric acid|carbon dioxide|sugar|A|MEDIUM|tutor1|MANUAL
+Q619|CHEM|Natural rubber becomes stronger and more elastic after...|vulcanisation|fermentation|neutralisation|distillation|A|HARD|tutor1|MANUAL
+Q620|CHEM|An exothermic reaction...|has no energy change|always needs light|releases heat to the surroundings|absorbs heat|C|EASY|tutor1|MANUAL
+Q621|CHEM|Dissolving ammonium nitrate in water makes the solution feel cold because the process is...|exothermic|neutral|explosive|endothermic|D|MEDIUM|tutor1|MANUAL
+Q622|CHEM|The Haber process produces...|sulphuric acid|ammonia|nitric acid|ethanol|B|MEDIUM|tutor1|MANUAL
+Q623|CHEM|The Contact process produces...|sulphuric acid|ethene|ammonia|chlorine|A|MEDIUM|tutor1|MANUAL
+Q624|CHEM|Avogadro constant is about...|1.60 x 10^-19 per mol|9.81 per mol|3.00 x 10^8 per mol|6.02 x 10^23 per mol|D|EASY|tutor1|MANUAL
+Q625|BIO|Which organelle carries out photosynthesis?|mitochondrion|chloroplast|ribosome|nucleus|B|EASY|tutor1|MANUAL
+Q626|BIO|Which organelle synthesises proteins?|chloroplast|ribosome|lysosome|vacuole|B|EASY|tutor1|MANUAL
+Q627|BIO|Which organelle contains the genetic material of a cell?|nucleus|cell wall|ribosome|vacuole|A|EASY|tutor1|MANUAL
+Q628|BIO|Which organelle contains hydrolytic enzymes that digest worn-out organelles?|Golgi apparatus|chloroplast|ribosome|lysosome|D|MEDIUM|tutor1|MANUAL
+Q629|BIO|Which organelle modifies, packages and transports proteins?|nucleus|chloroplast|Golgi apparatus|centriole|C|MEDIUM|tutor1|MANUAL
+Q630|BIO|The cell wall of a plant cell is mainly made of...|lipid|cellulose|protein|starch|B|EASY|tutor1|MANUAL
+Q631|BIO|Which structure controls substances entering and leaving a cell?|cell wall|plasma membrane|cytoplasm|nucleus|B|EASY|tutor1|MANUAL
+Q632|BIO|Which organism is unicellular?|hibiscus plant|human|frog|Amoeba sp.|D|EASY|tutor1|MANUAL
+Q633|BIO|What is the correct order of cell organisation?|cell, organ, tissue, system, organism|cell, tissue, organ, system, organism|organ, tissue, cell, system, organism|tissue, cell, organ, system, organism|B|EASY|tutor1|MANUAL
+Q634|BIO|The plasma membrane is mainly made of...|cellulose and starch|DNA and RNA|phospholipids and proteins|chitin and protein|C|MEDIUM|tutor1|MANUAL
+Q635|BIO|Movement of molecules from a region of high concentration to low concentration without energy is...|diffusion|endocytosis|osmosis against a gradient|active transport|A|EASY|tutor1|MANUAL
+Q636|BIO|Active transport requires...|light|energy from ATP and carrier proteins|no energy|only water|B|MEDIUM|tutor1|MANUAL
+Q637|BIO|A red blood cell placed in distilled water will...|stay the same|turn green|shrink|swell and burst|D|MEDIUM|tutor1|MANUAL
+Q638|BIO|A plant cell placed in a concentrated salt solution will undergo...|turgidity|plasmolysis|crenation only in animals|haemolysis|B|MEDIUM|tutor1|MANUAL
+Q639|BIO|A solution with a lower solute concentration than the cell sap is called...|hypotonic|saturated|isotonic|hypertonic|A|MEDIUM|tutor1|MANUAL
+Q640|BIO|Which molecule is the main source of energy in respiration?|vitamin C|DNA|glucose|cellulose|C|EASY|tutor1|MANUAL
+Q641|BIO|Enzymes are made of...|carbohydrates|proteins|minerals|lipids|B|EASY|tutor1|MANUAL
+Q642|BIO|Enzymes work as...|hormones|antibodies|vitamins|biological catalysts|D|EASY|tutor1|MANUAL
+Q643|BIO|What happens to most human enzymes above about 60 degrees C?|they multiply|they turn into fat|they work faster forever|they are denatured|D|MEDIUM|tutor1|MANUAL
+Q644|BIO|Pepsin works best in...|neutral conditions in the blood|the large intestine|acidic conditions in the stomach|alkaline conditions in the mouth|C|MEDIUM|tutor1|MANUAL
+Q645|BIO|Lipase digests fats into...|maltose|fatty acids and glycerol|amino acids|glucose|B|MEDIUM|tutor1|MANUAL
+Q646|BIO|Proteins are digested into...|amino acids|glucose|fatty acids|starch|A|EASY|tutor1|MANUAL
+Q647|BIO|Where is most digested food absorbed?|large intestine|oesophagus|small intestine (ileum)|stomach|C|EASY|tutor1|MANUAL
+Q648|BIO|Villi in the small intestine increase the...|amount of acid|size of the stomach|production of bile|surface area for absorption|D|MEDIUM|tutor1|MANUAL
+Q649|BIO|Bile is produced by the liver and stored in the...|gall bladder|appendix|stomach|pancreas|A|MEDIUM|tutor1|MANUAL
+Q650|BIO|Bile helps digestion by...|digesting proteins|absorbing water|emulsifying fats|digesting starch|C|MEDIUM|tutor1|MANUAL
+Q651|BIO|The main function of the large intestine (colon) is to...|produce insulin|produce bile|absorb water|digest proteins|C|EASY|tutor1|MANUAL
+Q652|BIO|A balanced diet should contain...|only proteins|carbohydrates, proteins, fats, vitamins, minerals, fibre and water|only fruits|only carbohydrates|B|EASY|tutor1|MANUAL
+Q653|BIO|Lack of vitamin C causes...|night blindness|scurvy|rickets|beriberi|B|MEDIUM|tutor1|MANUAL
+Q654|BIO|Lack of vitamin D causes...|anaemia|rickets|scurvy|goitre|B|MEDIUM|tutor1|MANUAL
+Q655|BIO|Lack of iron in the diet causes...|anaemia|scurvy|goitre|rickets|A|MEDIUM|tutor1|MANUAL
+Q656|BIO|Lack of iodine causes...|scurvy|night blindness|goitre|rickets|C|MEDIUM|tutor1|MANUAL
+Q657|BIO|Which test is used to detect starch?|Benedict's test turns brick-red|ethanol test turns cloudy|iodine solution turns blue-black|biuret test turns purple|C|EASY|tutor1|MANUAL
+Q658|BIO|Benedict's test is used to detect...|fat|protein|reducing sugars|starch|C|EASY|tutor1|MANUAL
+Q659|BIO|The biuret test is used to detect...|reducing sugar|starch|vitamin C|protein|D|EASY|tutor1|MANUAL
+Q660|BIO|The equation for photosynthesis uses...|nitrogen and water|carbon dioxide and water|oxygen and glucose|carbon dioxide and oxygen|B|EASY|tutor1|MANUAL
+Q661|BIO|Which pigment absorbs light for photosynthesis?|haemoglobin|keratin|melanin|chlorophyll|D|EASY|tutor1|MANUAL
+Q662|BIO|Which factor does NOT directly affect the rate of photosynthesis?|carbon dioxide concentration|light intensity|the colour of the flower petals|temperature|C|MEDIUM|tutor1|MANUAL
+Q663|BIO|Stomata on leaves allow...|seed formation|sugar transport|gaseous exchange|water absorption from soil|C|EASY|tutor1|MANUAL
+Q664|BIO|The cells that open and close stomata are...|xylem cells|palisade cells|guard cells|root hair cells|C|MEDIUM|tutor1|MANUAL
+Q665|BIO|Water is transported in plants through the...|phloem|stomata|xylem|cuticle|C|EASY|tutor1|MANUAL
+Q666|BIO|Sugars made in leaves are transported through the...|phloem|xylem|cuticle|root hair|A|EASY|tutor1|MANUAL
+Q667|BIO|Loss of water vapour from leaves is called...|translocation|germination|respiration|transpiration|D|EASY|tutor1|MANUAL
+Q668|BIO|Transpiration increases when...|the air is windy and dry|stomata are closed|it is dark|the air is humid|A|MEDIUM|tutor1|MANUAL
+Q669|BIO|Root hair cells are adapted to absorb water by having...|a thick cell wall|a large surface area|chloroplasts|no vacuole|B|MEDIUM|tutor1|MANUAL
+Q670|BIO|Anaerobic respiration in yeast produces...|ethanol and carbon dioxide|oxygen and glucose|lactic acid only|water and oxygen|A|MEDIUM|tutor1|MANUAL
+Q671|BIO|Anaerobic respiration in human muscles produces...|ethanol|lactic acid|starch|oxygen|B|MEDIUM|tutor1|MANUAL
+Q672|BIO|Which process releases the most energy per glucose molecule?|aerobic respiration|photosynthesis|fermentation by yeast|anaerobic respiration in muscle|A|MEDIUM|tutor1|MANUAL
+Q673|BIO|Gaseous exchange in humans takes place in the...|alveoli|bronchus|trachea|nasal cavity|A|EASY|tutor1|MANUAL
+Q674|BIO|Alveoli are efficient for gaseous exchange because they have...|few blood capillaries|thick walls|a dry surface|thin walls and a large surface area|D|MEDIUM|tutor1|MANUAL
+Q675|BIO|During inhalation, the diaphragm...|does not move|moves sideways|contracts and flattens|relaxes and curves upwards|C|MEDIUM|tutor1|MANUAL
+Q676|BIO|Which blood vessels carry blood away from the heart?|lymph vessels|arteries|veins|capillaries|B|EASY|tutor1|MANUAL
+Q677|BIO|Which blood vessels have valves to prevent backflow?|capillaries|arteries|aorta only|veins|D|MEDIUM|tutor1|MANUAL
+Q678|BIO|The exchange of substances between blood and cells happens at the...|heart|capillaries|veins|arteries|B|EASY|tutor1|MANUAL
+Q679|BIO|Which chamber of the heart pumps blood to the whole body?|right atrium|right ventricle|left atrium|left ventricle|D|MEDIUM|tutor1|MANUAL
+Q680|BIO|The pulmonary artery carries blood from the heart to the...|brain|kidneys|liver|lungs|D|MEDIUM|tutor1|MANUAL
+Q681|BIO|Haemoglobin in red blood cells carries...|oxygen|enzymes|hormones only|antibodies|A|EASY|tutor1|MANUAL
+Q682|BIO|Which white blood cells produce antibodies?|lymphocytes|platelets|phagocytes|erythrocytes|A|MEDIUM|tutor1|MANUAL
+Q683|BIO|Vaccination provides...|artificial passive immunity only|natural passive immunity|artificial active immunity|no immunity|C|HARD|tutor1|MANUAL
+Q684|BIO|A person with blood group O can donate blood to...|group O only|all ABO blood groups|group AB only|group A only|B|MEDIUM|tutor1|MANUAL
+Q685|BIO|The functional unit of the kidney is the...|nephron|neuron|villus|alveolus|A|MEDIUM|tutor1|MANUAL
+Q686|BIO|Urea is produced in the...|liver|kidney|lungs|bladder|A|MEDIUM|tutor1|MANUAL
+Q687|BIO|Which hormone regulates blood glucose by lowering it?|glucagon|insulin|thyroxine|adrenaline|B|EASY|tutor1|MANUAL
+Q688|BIO|Which hormone raises blood glucose levels?|insulin|oestrogen|antidiuretic hormone|glucagon|D|MEDIUM|tutor1|MANUAL
+Q689|BIO|Adrenaline is produced during...|sleep|stress or danger|growth only|digestion only|B|EASY|tutor1|MANUAL
+Q690|BIO|The basic unit of the nervous system is the...|chromosome|nephron|neuron|alveolus|C|EASY|tutor1|MANUAL
+Q691|BIO|A quick automatic response such as pulling your hand from a hot object is a...|hormone response|voluntary action|reflex action|learned skill|C|EASY|tutor1|MANUAL
+Q692|BIO|The junction between two neurones is called a...|axon|synapse|nephron|dendrite|B|MEDIUM|tutor1|MANUAL
+Q693|BIO|Which part of the brain controls thinking and memory?|medulla oblongata|cerebrum|cerebellum|spinal cord|B|MEDIUM|tutor1|MANUAL
+Q694|BIO|Which part of the brain controls breathing and heartbeat?|medulla oblongata|cerebellum|cerebrum|pituitary gland|A|MEDIUM|tutor1|MANUAL
+Q695|BIO|Plant growth towards light is called...|thigmotropism|phototropism|hydrotropism|geotropism|B|EASY|tutor1|MANUAL
+Q696|BIO|The plant hormone that causes phototropism is...|adrenaline|testosterone|auxin|insulin|C|MEDIUM|tutor1|MANUAL
+Q697|BIO|Mitosis produces...|one cell|four different gametes|cells with half the chromosomes|two genetically identical daughter cells|D|MEDIUM|tutor1|MANUAL
+Q698|BIO|Meiosis produces...|one large cell|four daughter cells with half the chromosome number|cells for growth only|two identical cells|B|MEDIUM|tutor1|MANUAL
+Q699|BIO|A normal human body cell has...|46 chromosomes|23 chromosomes|48 chromosomes|92 chromosomes|A|EASY|tutor1|MANUAL
+Q700|BIO|A human gamete has...|23 chromosomes|44 chromosomes|46 chromosomes|22 chromosomes|A|EASY|tutor1|MANUAL
+Q701|BIO|The sex chromosomes of a human male are...|YY|XX|XO|XY|D|EASY|tutor1|MANUAL
+Q702|BIO|DNA is found mainly in the...|nucleus|cell membrane|vacuole|cell wall|A|EASY|tutor1|MANUAL
+Q703|BIO|A permanent change in DNA is called a...|mutation|mitosis|reflex|variation in diet|A|MEDIUM|tutor1|MANUAL
+Q704|BIO|Down syndrome is caused by...|a bacterial infection|an extra copy of chromosome 21|a lack of vitamins|too much exercise|B|HARD|tutor1|MANUAL
+Q705|BIO|An allele that is expressed whenever it is present is...|mutant|dominant|codominant only in plants|recessive|B|MEDIUM|tutor1|MANUAL
+Q706|BIO|An organism with two identical alleles (TT or tt) is...|heterozygous|hybrid|homozygous|mutant|C|MEDIUM|tutor1|MANUAL
+Q707|BIO|A cross Tt x tt gives tall and short offspring in the ratio...|1:2:1|3:1|all tall|1:1|D|HARD|tutor1|MANUAL
+Q708|BIO|The producers in a food chain are...|decomposers|green plants|herbivores|carnivores|B|EASY|tutor1|MANUAL
+Q709|BIO|Organisms that break down dead matter are...|primary consumers|decomposers|producers|predators|B|EASY|tutor1|MANUAL
+Q710|BIO|In the nitrogen cycle, nitrogen-fixing bacteria are found in root nodules of...|ferns|grasses|cacti|legumes|D|HARD|tutor1|MANUAL
+Q711|BIO|The relationship between a tapeworm and its host is...|mutualism|parasitism|commensalism|competition|B|MEDIUM|tutor1|MANUAL
+Q712|BIO|The relationship between a remora fish and a shark is an example of...|commensalism|predation|competition|parasitism|A|HARD|tutor1|MANUAL
+Q713|BIO|Which gas is the main cause of the greenhouse effect from burning fossil fuels?|carbon dioxide|argon|nitrogen|oxygen|A|EASY|tutor1|MANUAL
+Q714|BIO|Eutrophication is caused by...|planting trees|clean rainwater|excess fertiliser running into water|recycling paper|C|HARD|tutor1|MANUAL
+Q715|MATH|Find 85% of 260.|2210|87.6|39|221|D|EASY|tutor1|MANUAL
+Q716|MATH|Simplify 2^4 x 2^4.|4^8|2^1|2^16|2^8|D|EASY|tutor1|MANUAL
+Q717|MATH|Find the gradient of the straight line passing through (-5, 0) and (-3, -4).|-2|-1|-0.5|2|A|EASY|tutor1|MANUAL
+Q718|MATH|Convert 29 (base 10) to base 5.|401|103|110|104|D|MEDIUM|tutor1|MANUAL
+Q719|MATH|The two shorter sides of a right-angled triangle are 15 cm and 36 cm. Find the length of the hypotenuse.|37 cm|51 cm|39 cm|40 cm|C|EASY|tutor1|MANUAL
+Q720|MATH|RM3000 is saved at 2% simple interest per year. Find the interest after 2 years.|3120|60|240|120|D|MEDIUM|tutor1|MANUAL
+Q721|MATH|RM500 is saved at 3% simple interest per year. Find the interest after 3 years.|45|15|90|545|A|MEDIUM|tutor1|MANUAL
+Q722|MATH|Find the area of a rectangle measuring 13 cm by 5 cm.|36 cm^2|130 cm^2|65 cm^2|18 cm^2|C|EASY|tutor1|MANUAL
+Q723|MATH|Solve 4x + 15 = 59.|18.5|10|12|11|D|EASY|tutor1|MANUAL
+Q724|MATH|Find the gradient of the straight line passing through (5, -3) and (8, 9).|4|5|0.25|-4|A|EASY|tutor1|MANUAL
+Q725|MATH|Find the perimeter of a rectangle measuring 3 cm by 13 cm.|32 cm|16 cm|39 cm|12 cm|A|EASY|tutor1|MANUAL
+Q726|MATH|Convert 39 (base 10) to base 8.|46|47|74|50|B|MEDIUM|tutor1|MANUAL
+Q727|MATH|The two shorter sides of a right-angled triangle are 7 cm and 24 cm. Find the length of the hypotenuse.|26 cm|25 cm|31 cm|23 cm|B|EASY|tutor1|MANUAL
+Q728|MATH|Convert 59 (base 10) to base 5.|214|412|213|220|A|MEDIUM|tutor1|MANUAL
+Q729|MATH|The two shorter sides of a right-angled triangle are 21 cm and 72 cm. Find the length of the hypotenuse.|73 cm|93 cm|75 cm|76 cm|C|EASY|tutor1|MANUAL
+Q730|MATH|Solve 6x + 17 = 65.|9|8|7|13.67|B|EASY|tutor1|MANUAL
+Q731|MATH|A bag has 8 red, 7 blue and 6 green marbles. A marble is picked at random. Find the probability that it is red.|9/22|1/3|8/13|8/21|D|EASY|tutor1|MANUAL
+Q732|MATH|Solve 7x + 10 = 59.|9.86|8|6|7|D|EASY|tutor1|MANUAL
+Q733|MATH|Find 85% of 480.|89.8|72|408|4080|C|EASY|tutor1|MANUAL
+Q734|MATH|Find the mean of 7, 14, 11, 10, 13.|11|55|10|12|A|EASY|tutor1|MANUAL
+Q735|MATH|Expand (x + 6)(x + 7).|x^2 + 42x + 13|x^2 + 13x|2x + 13|x^2 + 13x + 42|D|MEDIUM|tutor1|MANUAL
+Q736|MATH|Find the mean of 11, 2, 8, 5, 39.|12|13|14|65|B|EASY|tutor1|MANUAL
+Q737|MATH|Simplify 4^8 x 4^5.|16^13|4^3|4^40|4^13|D|EASY|tutor1|MANUAL
+Q738|MATH|Expand (x + 6)(x + 8).|2x + 14|x^2 + 48x + 14|x^2 + 14x|x^2 + 14x + 48|D|MEDIUM|tutor1|MANUAL
+Q739|MATH|Find the area of a rectangle measuring 9 cm by 12 cm.|21 cm^2|108 cm^2|216 cm^2|42 cm^2|B|EASY|tutor1|MANUAL
+Q740|MATH|Convert 39 (base 10) to base 2.|100111|111001|101000|100110|A|MEDIUM|tutor1|MANUAL
+Q741|MATH|RM5000 is saved at 4% simple interest per year. Find the interest after 3 years.|600|5600|1200|200|A|MEDIUM|tutor1|MANUAL
+Q742|MATH|Convert 42 (base 10) to base 5.|132|133|231|131|A|MEDIUM|tutor1|MANUAL
+Q743|MATH|Find the area of a rectangle measuring 7 cm by 13 cm.|20 cm^2|40 cm^2|182 cm^2|91 cm^2|D|EASY|tutor1|MANUAL
+Q744|MATH|Find the perimeter of a rectangle measuring 10 cm by 8 cm.|36 cm|40 cm|80 cm|18 cm|A|EASY|tutor1|MANUAL
+Q745|MATH|RM1500 is saved at 4% simple interest per year. Find the interest after 3 years.|360|60|1680|180|D|MEDIUM|tutor1|MANUAL
+Q746|MATH|Convert 17 (base 10) to base 2.|10011|10010|10001|10000|C|MEDIUM|tutor1|MANUAL
+Q747|MATH|Convert 57 (base 10) to base 5.|213|212|214|211|B|MEDIUM|tutor1|MANUAL
+Q748|MATH|Simplify 5^3 x 5^6.|5^18|5^9|25^9|5^3|B|EASY|tutor1|MANUAL
+Q749|MATH|RM2000 is saved at 8% simple interest per year. Find the interest after 4 years.|640|1280|2640|160|A|MEDIUM|tutor1|MANUAL
+Q750|MATH|RM3500 is saved at 2% simple interest per year. Find the interest after 2 years.|140|70|3640|280|A|MEDIUM|tutor1|MANUAL
+Q751|MATH|A bag has 8 red, 8 blue marbles. A marble is picked at random. Find the probability that it is red.|8/17|8/8|9/17|1/2|D|EASY|tutor1|MANUAL
+Q752|MATH|Solve 8x + 16 = 32.|2|1|6|3|A|EASY|tutor1|MANUAL
+Q753|MATH|Expand (x + 4)(x + 2).|x^2 + 6x|x^2 + 8x + 6|2x + 6|x^2 + 6x + 8|D|MEDIUM|tutor1|MANUAL
+Q754|MATH|Find the gradient of the straight line passing through (-4, -5) and (-2, -7).|-1|-2|0|1|A|EASY|tutor1|MANUAL
+Q755|MATH|Find 15% of 440.|374|66|660|19.4|B|EASY|tutor1|MANUAL
+Q756|MATH|Find 35% of 160.|36.6|560|104|56|D|EASY|tutor1|MANUAL
+Q757|MATH|Expand (x + 5)(x + 4).|2x + 9|x^2 + 20x + 9|x^2 + 9x + 20|x^2 + 9x|C|MEDIUM|tutor1|MANUAL
+Q758|MATH|Find 65% of 600.|3900|71|210|390|D|EASY|tutor1|MANUAL
+Q759|MATH|Find 60% of 60.|60.6|36|24|360|B|EASY|tutor1|MANUAL
+Q760|MATH|Find 15% of 140.|119|210|16.4|21|D|EASY|tutor1|MANUAL
+Q761|MATH|Convert 6 (base 10) to base 2.|011|101|111|110|D|MEDIUM|tutor1|MANUAL
+Q762|MATH|A bag has 4 red, 7 blue and 3 green marbles. A marble is picked at random. Find the probability that it is red.|1/3|4/10|1/2|2/7|D|EASY|tutor1|MANUAL
+Q763|MATH|RM2000 is saved at 5% simple interest per year. Find the interest after 3 years.|2300|300|100|600|B|MEDIUM|tutor1|MANUAL
+Q764|MATH|Expand (x + 7)(x + 3).|x^2 + 10x + 21|x^2 + 10x|x^2 + 21x + 10|2x + 10|A|MEDIUM|tutor1|MANUAL
+Q765|MATH|Simplify 6^9 x 6^6.|6^15|6^3|36^15|6^54|A|EASY|tutor1|MANUAL
+Q766|MATH|A bag has 6 red, 2 blue marbles. A marble is picked at random. Find the probability that it is red.|3/4|7/9|6/2|1/4|A|EASY|tutor1|MANUAL
+Q767|MATH|Solve 8x + 14 = 94.|10|11|9|13.5|A|EASY|tutor1|MANUAL
+Q768|MATH|A bag has 3 red, 5 blue and 6 green marbles. A marble is picked at random. Find the probability that it is red.|5/14|3/14|4/15|3/11|B|EASY|tutor1|MANUAL
+Q769|MATH|A bag has 8 red, 6 blue and 4 green marbles. A marble is picked at random. Find the probability that it is red.|8/10|4/9|1/3|9/19|B|EASY|tutor1|MANUAL
+Q770|MATH|Find the gradient of the straight line passing through (-5, 5) and (-3, -3).|4|-0.25|-3|-4|D|EASY|tutor1|MANUAL
+Q771|MATH|Find the gradient of the straight line passing through (-3, -3) and (-1, -11).|-4|4|-0.25|-3|A|EASY|tutor1|MANUAL
+Q772|MATH|Solve 9x + 19 = 100.|13.22|10|8|9|D|EASY|tutor1|MANUAL
+Q773|MATH|Convert 8 (base 10) to base 8.|7|11|10|01|C|MEDIUM|tutor1|MANUAL
+Q774|MATH|Find the perimeter of a rectangle measuring 6 cm by 8 cm.|28 cm|24 cm|14 cm|48 cm|A|EASY|tutor1|MANUAL
+Q775|MATH|A bag has 2 red, 9 blue and 2 green marbles. A marble is picked at random. Find the probability that it is red.|9/13|2/13|2/11|3/14|B|EASY|tutor1|MANUAL
+Q776|MATH|Simplify 7^5 x 7^7.|7^2|7^35|49^12|7^12|D|EASY|tutor1|MANUAL
+Q777|MATH|Solve 6x + 1 = 55.|10|8|9.33|9|D|EASY|tutor1|MANUAL
+Q778|MATH|Simplify 4^7 x 4^4.|4^3|16^11|4^28|4^11|D|EASY|tutor1|MANUAL
+Q779|ADDMATH|Find the 4th term of the geometric progression 5, 10, 20, ...|20|40|80|44|B|MEDIUM|tutor1|MANUAL
+Q780|ADDMATH|Find the sum of the roots of 2x^2 + 0x - 2 = 0.|1|1/2|0|-1|C|MEDIUM|tutor1|MANUAL
+Q781|ADDMATH|Solve 5^x = 625.|x = 3|x = 125|x = 4|x = 5|C|EASY|tutor1|MANUAL
+Q782|ADDMATH|Find the 5th term of the geometric progression 1, 2, 4, ...|16|8|32|10|A|MEDIUM|tutor1|MANUAL
+Q783|ADDMATH|The quadratic equation x^2 + 14x + k = 0 has two equal roots. Find k.|7|196|49|98|C|MEDIUM|tutor1|MANUAL
+Q784|ADDMATH|Solve 2^x = 16.|x = 5|x = 8|x = 3|x = 4|D|EASY|tutor1|MANUAL
+Q785|ADDMATH|Given f(x) = 4x - 1, find f(0).|-4|-1|3|1|B|EASY|tutor1|MANUAL
+Q786|ADDMATH|Find the 12th term of the arithmetic progression -2, 2, 6, ...|46|48|38|42|D|EASY|tutor1|MANUAL
+Q787|ADDMATH|Find the sum of the first 10 terms of the arithmetic progression 10, 15, 20, ...|550|375|325|55|C|MEDIUM|tutor1|MANUAL
+Q788|ADDMATH|The quadratic equation x^2 + 6x + k = 0 has two equal roots. Find k.|3|18|36|9|D|MEDIUM|tutor1|MANUAL
+Q789|ADDMATH|Find the 20th term of the arithmetic progression 2, 7, 12, ...|100|102|97|92|C|EASY|tutor1|MANUAL
+Q790|ADDMATH|Evaluate log3(243).|6|5|81|4|B|EASY|tutor1|MANUAL
+Q791|ADDMATH|Given f(x) = 2x + 5, find f(-4).|3|-13|2|-3|D|EASY|tutor1|MANUAL
+Q792|ADDMATH|The quadratic equation x^2 + 2x + k = 0 has two equal roots. Find k.|4|2|0|1|D|MEDIUM|tutor1|MANUAL
+Q793|ADDMATH|In how many ways can 4 people be chosen from 5 people and arranged in a row?|625|20|120|5|C|HARD|tutor1|MANUAL
+Q794|ADDMATH|Solve 5^x = 125.|x = 3|x = 2|x = 25|x = 4|A|EASY|tutor1|MANUAL
+Q795|ADDMATH|In how many ways can a committee of 4 be chosen from 7 students?|35|28|840|2401|A|HARD|tutor1|MANUAL
+Q796|ADDMATH|The quadratic equation x^2 + 16x + k = 0 has two equal roots. Find k.|128|8|256|64|D|MEDIUM|tutor1|MANUAL
+Q797|ADDMATH|Find the integral of 20x^3 dx.|5x^3 + c|5x^4 + c|60x^2 + c|20x^4 + c|B|MEDIUM|tutor1|MANUAL
+Q798|ADDMATH|Given f(x) = 6x + 8, find f(3).|26|17|66|10|A|EASY|tutor1|MANUAL
+Q799|ADDMATH|In how many ways can 4 people be chosen from 7 people and arranged in a row?|2401|28|35|840|D|HARD|tutor1|MANUAL
+Q800|ADDMATH|Find the product of the roots of 2x^2 - 22x + 60 = 0.|31|30|-30|11|B|MEDIUM|tutor1|MANUAL
+Q801|ADDMATH|In how many ways can 4 people be chosen from 8 people and arranged in a row?|1680|4096|70|32|A|HARD|tutor1|MANUAL
+Q802|ADDMATH|In how many ways can 2 people be chosen from 9 people and arranged in a row?|18|72|36|81|B|HARD|tutor1|MANUAL
+Q803|ADDMATH|Find the product of the roots of 1x^2 + 10x + 24 = 0.|-10|-24|25|24|D|MEDIUM|tutor1|MANUAL
+Q804|ADDMATH|Given f(x) = 5x + 6, find f(-5).|-19|6|5|-31|A|EASY|tutor1|MANUAL
+Q805|ADDMATH|Find the 7th term of the geometric progression 5, 15, 45, ...|10935|3645|105|1215|B|MEDIUM|tutor1|MANUAL
+Q806|ADDMATH|Find the 5th term of the geometric progression 3, 9, 27, ...|729|45|81|243|D|MEDIUM|tutor1|MANUAL
+Q807|ADDMATH|In how many ways can a committee of 3 be chosen from 4 students?|4|24|64|12|A|HARD|tutor1|MANUAL
+Q808|ADDMATH|In how many ways can a committee of 2 be chosen from 7 students?|49|14|42|21|D|HARD|tutor1|MANUAL
+Q809|ADDMATH|Find the integral of 8x^1 dx.|4x^1 + c|4x^2 + c|8x^2 + c|8x^0 + c|B|MEDIUM|tutor1|MANUAL
+Q810|ADDMATH|Find the product of the roots of 2x^2 + 18x + 40 = 0.|21|20|-20|-9|B|MEDIUM|tutor1|MANUAL
+Q811|ADDMATH|Find the product of the roots of 4x^2 + 48x + 144 = 0.|-12|36|-36|37|B|MEDIUM|tutor1|MANUAL
+Q812|ADDMATH|Find the sum of the first 13 terms of the arithmetic progression 1, 4, 7, ...|481|37|247|286|C|MEDIUM|tutor1|MANUAL
+Q813|ADDMATH|Find the sum of the roots of 2x^2 + 2x - 60 = 0.|-1|-30|1|0|A|MEDIUM|tutor1|MANUAL
+Q814|ADDMATH|Solve 2^x = 32.|x = 16|x = 4|x = 6|x = 5|D|EASY|tutor1|MANUAL
+Q815|ADDMATH|Find dy/dx if y = 8x^3.|24x^2|8x^2|24x^4|24x^3|A|EASY|tutor1|MANUAL
+Q816|ADDMATH|Find the 19th term of the arithmetic progression -2, 4, 10, ...|100|114|112|106|D|EASY|tutor1|MANUAL
+Q817|ADDMATH|Given f(x) = 3x - 8, find f(1).|-21|-4|11|-5|D|EASY|tutor1|MANUAL
+Q818|ADDMATH|Find the sum of the roots of 3x^2 + 0x - 3 = 0.|0|-1|1|1/3|A|MEDIUM|tutor1|MANUAL
+Q819|ADDMATH|Given f(x) = 6x + 4, find f(5).|54|34|26|15|B|EASY|tutor1|MANUAL
+Q820|ADDMATH|Evaluate log2(2).|2|0|1|0.5|C|EASY|tutor1|MANUAL
+Q821|ADDMATH|Solve 3^x = 27.|x = 9|x = 3|x = 4|x = 2|B|EASY|tutor1|MANUAL
+Q822|ADDMATH|In how many ways can a committee of 2 be chosen from 6 students?|12|36|15|30|C|HARD|tutor1|MANUAL
+Q823|ADDMATH|Evaluate log2(4).|1|3|2|4|C|EASY|tutor1|MANUAL
+Q824|ADDMATH|Given f(x) = 7x + 2, find f(7).|47|51|63|16|B|EASY|tutor1|MANUAL
+Q825|ADDMATH|Find the 4th term of the geometric progression 2, 6, 18, ...|18|162|54|24|C|MEDIUM|tutor1|MANUAL
+Q826|ADDMATH|Evaluate log5(25).|5|1|3|2|D|EASY|tutor1|MANUAL
+Q827|ADDMATH|Given f(x) = 8x + 1, find f(-3).|-25|6|-16|-23|D|EASY|tutor1|MANUAL
+Q828|ADDMATH|Find dy/dx if y = 7x^4.|7x^3|28x^4|28x^3|28x^5|C|EASY|tutor1|MANUAL
+Q829|ADDMATH|In how many ways can 3 people be chosen from 9 people and arranged in a row?|504|729|84|27|A|HARD|tutor1|MANUAL
+Q830|ADDMATH|Evaluate log3(27).|3|9|2|4|A|EASY|tutor1|MANUAL
+Q831|ADDMATH|Solve 5^x = 3125.|x = 625|x = 4|x = 6|x = 5|D|EASY|tutor1|MANUAL
+Q832|ADDMATH|Evaluate log3(81).|3|5|4|27|C|EASY|tutor1|MANUAL
+Q833|ADDMATH|Evaluate log3(3).|0.5|2|0|1|D|EASY|tutor1|MANUAL
+Q834|ADDMATH|The quadratic equation x^2 + 18x + k = 0 has two equal roots. Find k.|324|81|162|9|B|MEDIUM|tutor1|MANUAL
+Q835|ADDMATH|Find dy/dx if y = 3x^5.|15x^4|15x^6|15x^5|3x^4|A|EASY|tutor1|MANUAL
+Q836|ADDMATH|Given f(x) = 8x - 9, find f(-1).|1|-17|-80|-2|B|EASY|tutor1|MANUAL
+Q837|ADDMATH|In how many ways can a committee of 3 be chosen from 7 students?|21|210|343|35|D|HARD|tutor1|MANUAL
+Q838|ADDMATH|Evaluate log2(32).|16|6|4|5|D|EASY|tutor1|MANUAL
+Q839|ADDMATH|Find the 8th term of the arithmetic progression -2, 4, 10, ...|46|40|34|48|B|EASY|tutor1|MANUAL
+Q840|ADDMATH|In how many ways can a committee of 3 be chosen from 5 students?|10|60|125|15|A|HARD|tutor1|MANUAL
+Q841|ADDMATH|Given f(x) = 5x - 7, find f(6).|4|37|-5|23|D|EASY|tutor1|MANUAL
+Q842|PHY|A wave has a frequency of 260 Hz and a wavelength of 7 m. Find its speed.|3640 m/s|267 m/s|1820 m/s|37.14 m/s|C|MEDIUM|tutor1|MANUAL
+Q843|PHY|Find the kinetic energy of a 2 kg object moving at 7 m/s.|7 J|49 J|98 J|14 J|B|MEDIUM|tutor1|MANUAL
+Q844|PHY|A current of 2 A flows through a 9 ohm resistor. Find the potential difference across it.|18 V|11 V|4.5 V|36 V|A|EASY|tutor1|MANUAL
+Q845|PHY|Find the heat needed to raise the temperature of 2 kg of a substance by 8 degrees C. (c = 4200 J per kg per degree C)|67200 J|33600 J|8400 J|672000 J|A|HARD|tutor1|MANUAL
+Q846|PHY|Find the heat needed to raise the temperature of 4 kg of a substance by 6 degrees C. (c = 4200 J per kg per degree C)|16800 J|1008000 J|100800 J|25200 J|C|HARD|tutor1|MANUAL
+Q847|PHY|Find the force needed to give a 47 kg mass an acceleration of 10 m/s^2.|940 N|470 N|57 N|4.7 N|B|EASY|tutor1|MANUAL
+Q848|PHY|Find the kinetic energy of a 8 kg object moving at 5 m/s.|200 J|100 J|40 J|20 J|B|MEDIUM|tutor1|MANUAL
+Q849|PHY|Find the kinetic energy of a 14 kg object moving at 2 m/s.|30.8 J|28 J|14 J|56 J|B|MEDIUM|tutor1|MANUAL
+Q850|PHY|A 36 V supply is connected across a 12 ohm resistor. Find the current.|432 A|3 A|4 A|0.33 A|B|EASY|tutor1|MANUAL
+Q851|PHY|Find the force needed to give a 23 kg mass an acceleration of 6 m/s^2.|29 N|276 N|3.83 N|138 N|D|EASY|tutor1|MANUAL
+Q852|PHY|Resistors of 10 ohm, 11 ohm and 7 ohm are connected in series. Find the effective resistance.|28 ohm|770 ohm|9.33 ohm|21 ohm|A|EASY|tutor1|MANUAL
+Q853|PHY|Find the gravitational potential energy gained when a 7 kg object is lifted 10 m. (g = 10 N/kg)|80 J|350 J|700 J|70 J|C|MEDIUM|tutor1|MANUAL
+Q854|PHY|Find the gravitational potential energy gained when a 12 kg object is lifted 4 m. (g = 10 N/kg)|480 J|48 J|124 J|240 J|A|MEDIUM|tutor1|MANUAL
+Q855|PHY|Find the gravitational potential energy gained when a 17 kg object is lifted 13 m. (g = 10 N/kg)|2210 J|221 J|1105 J|183 J|A|MEDIUM|tutor1|MANUAL
+Q856|PHY|An appliance uses 12 V and draws a current of 9 A. Find its power.|1.33 W|21 W|108 W|972 W|C|EASY|tutor1|MANUAL
+Q857|PHY|Find the force needed to give a 36 kg mass an acceleration of 7 m/s^2.|5.14 N|252 N|504 N|43 N|B|EASY|tutor1|MANUAL
+Q858|PHY|A 8 V supply is connected across a 8 ohm resistor. Find the current.|0 A|64 A|2 A|1 A|D|EASY|tutor1|MANUAL
+Q859|PHY|A force of 1000 N acts on an area of 5 m^2. Find the pressure.|100 Pa|1005 Pa|200 Pa|5000 Pa|C|MEDIUM|tutor1|MANUAL
+Q860|PHY|An appliance uses 24 V and draws a current of 7 A. Find its power.|31 W|3.43 W|1176 W|168 W|D|EASY|tutor1|MANUAL
+Q861|PHY|An appliance uses 240 V and draws a current of 9 A. Find its power.|249 W|19440 W|26.67 W|2160 W|D|EASY|tutor1|MANUAL
+Q862|PHY|Find the heat needed to raise the temperature of 4 kg of a substance by 8 degrees C. (c = 390 J per kg per degree C)|12480 J|124800 J|1560 J|3120 J|A|HARD|tutor1|MANUAL
+Q863|PHY|A force of 880 N acts on an area of 4 m^2. Find the pressure.|220 Pa|110 Pa|884 Pa|3520 Pa|A|MEDIUM|tutor1|MANUAL
+Q864|PHY|Find the gravitational potential energy gained when a 14 kg object is lifted 12 m. (g = 10 N/kg)|152 J|840 J|168 J|1680 J|D|MEDIUM|tutor1|MANUAL
+Q865|PHY|A block has a mass of 240 g and a volume of 2 cm^3. Find its density.|0.02 g/cm^3|122 g/cm^3|480 g/cm^3|120 g/cm^3|D|EASY|tutor1|MANUAL
+Q866|PHY|Find the momentum of a 6 kg object moving at 16 m/s.|768 kg m/s|96 kg m/s|192 kg m/s|22 kg m/s|B|MEDIUM|tutor1|MANUAL
+Q867|PHY|Find the momentum of a 18 kg object moving at 19 m/s.|3249 kg m/s|684 kg m/s|342 kg m/s|37 kg m/s|C|MEDIUM|tutor1|MANUAL
+Q868|PHY|Find the heat needed to raise the temperature of 1 kg of a substance by 12 degrees C. (c = 390 J per kg per degree C)|390 J|4680 J|5148 J|46800 J|B|HARD|tutor1|MANUAL
+Q869|PHY|Find the gravitational potential energy gained when a 16 kg object is lifted 9 m. (g = 10 N/kg)|720 J|169 J|144 J|1440 J|D|MEDIUM|tutor1|MANUAL
+Q870|PHY|A 12 V supply is connected across a 12 ohm resistor. Find the current.|1 A|2 A|0 A|144 A|A|EASY|tutor1|MANUAL
+Q871|PHY|A car moving at 5 m/s accelerates uniformly at 5 m/s^2 for 6 s. Find its final velocity.|16 m/s|35 m/s|38.5 m/s|30 m/s|B|EASY|tutor1|MANUAL
+Q872|PHY|A wave has a frequency of 70 Hz and a wavelength of 2 m. Find its speed.|280 m/s|140 m/s|72 m/s|35 m/s|B|MEDIUM|tutor1|MANUAL
+Q873|PHY|Find the gravitational potential energy gained when a 16 kg object is lifted 3 m. (g = 10 N/kg)|48 J|240 J|163 J|480 J|D|MEDIUM|tutor1|MANUAL
+Q874|PHY|Find the kinetic energy of a 6 kg object moving at 1 m/s.|4 J|2 J|6 J|3 J|D|MEDIUM|tutor1|MANUAL
+Q875|PHY|A current of 3 A flows through a 11 ohm resistor. Find the potential difference across it.|66 V|14 V|33 V|3.67 V|C|EASY|tutor1|MANUAL
+Q876|PHY|An appliance uses 6 V and draws a current of 4 A. Find its power.|10 W|1.5 W|96 W|24 W|D|EASY|tutor1|MANUAL
+Q877|PHY|An appliance uses 24 V and draws a current of 9 A. Find its power.|1944 W|216 W|2.67 W|33 W|B|EASY|tutor1|MANUAL
+Q878|PHY|Find the kinetic energy of a 16 kg object moving at 10 m/s.|80 J|1600 J|800 J|160 J|C|MEDIUM|tutor1|MANUAL
+Q879|PHY|Find the kinetic energy of a 12 kg object moving at 5 m/s.|30 J|60 J|300 J|150 J|D|MEDIUM|tutor1|MANUAL
+Q880|PHY|A car moving at 4 m/s accelerates uniformly at 2 m/s^2 for 7 s. Find its final velocity.|14 m/s|13 m/s|30 m/s|18 m/s|D|EASY|tutor1|MANUAL
+Q881|PHY|A block has a mass of 60 g and a volume of 2 cm^3. Find its density.|0.07 g/cm^3|120 g/cm^3|30 g/cm^3|32 g/cm^3|C|EASY|tutor1|MANUAL
+Q882|PHY|Find the heat needed to raise the temperature of 3 kg of a substance by 17 degrees C. (c = 4200 J per kg per degree C)|214200 J|12600 J|71400 J|2142000 J|A|HARD|tutor1|MANUAL
+Q883|PHY|A wave has a frequency of 160 Hz and a wavelength of 4 m. Find its speed.|164 m/s|640 m/s|40 m/s|1280 m/s|B|MEDIUM|tutor1|MANUAL
+Q884|PHY|Find the gravitational potential energy gained when a 12 kg object is lifted 14 m. (g = 10 N/kg)|168 J|840 J|1680 J|134 J|C|MEDIUM|tutor1|MANUAL
+Q885|PHY|A 60 V supply is connected across a 10 ohm resistor. Find the current.|600 A|6 A|0.17 A|7 A|B|EASY|tutor1|MANUAL
+Q886|PHY|Resistors of 11 ohm, 2 ohm and 4 ohm are connected in series. Find the effective resistance.|13 ohm|88 ohm|5.67 ohm|17 ohm|D|EASY|tutor1|MANUAL
+Q887|PHY|Find the momentum of a 16 kg object moving at 14 m/s.|448 kg m/s|1568 kg m/s|30 kg m/s|224 kg m/s|D|MEDIUM|tutor1|MANUAL
+Q888|PHY|A wave has a frequency of 250 Hz and a wavelength of 9 m. Find its speed.|4500 m/s|259 m/s|27.78 m/s|2250 m/s|D|MEDIUM|tutor1|MANUAL
+Q889|PHY|A car moving at 4 m/s accelerates uniformly at 1 m/s^2 for 9 s. Find its final velocity.|13 m/s|37 m/s|9 m/s|14 m/s|A|EASY|tutor1|MANUAL
+Q890|PHY|A 45 V supply is connected across a 9 ohm resistor. Find the current.|6 A|405 A|5 A|0.2 A|C|EASY|tutor1|MANUAL
+Q891|CHEM|How many moles are in 20 g of magnesium oxide (MgO)? (Relative molecular mass = 40)|1 mol|80 mol|0.5 mol|800 mol|C|MEDIUM|tutor1|MANUAL
+Q892|CHEM|0.7 mol of solute is dissolved in water to make 0.25 dm^3 of solution. Find the concentration.|2.8 mol/dm^3|0.36 mol/dm^3|5.6 mol/dm^3|0.18 mol/dm^3|A|MEDIUM|tutor1|MANUAL
+Q893|CHEM|An atom has proton number 7 and nucleon number 14. How many neutrons does it have?|8|21|14|7|D|EASY|tutor1|MANUAL
+Q894|CHEM|Find the relative formula mass of HCl. (H = 1, C = 12, N = 14, O = 16, Na = 23, Mg = 24, S = 32, Cl = 35.5, K = 39, Ca = 40, Cu = 64)|35.5|36.5|73|52.5|B|MEDIUM|tutor1|MANUAL
+Q895|CHEM|An atom has proton number 11 and nucleon number 23. How many neutrons does it have?|23|11|12|34|C|EASY|tutor1|MANUAL
+Q896|CHEM|An atom has proton number 17 and nucleon number 35. How many neutrons does it have?|35|17|18|52|C|EASY|tutor1|MANUAL
+Q897|CHEM|How many moles of solute are in 250 cm^3 of a 4 mol/dm^3 solution?|10 mol|1 mol|1000 mol|16 mol|B|HARD|tutor1|MANUAL
+Q898|CHEM|0.3 mol of solute is dissolved in water to make 0.25 dm^3 of solution. Find the concentration.|0.08 mol/dm^3|1.2 mol/dm^3|0.83 mol/dm^3|2.4 mol/dm^3|B|MEDIUM|tutor1|MANUAL
+Q899|CHEM|Find the volume of 0.25 mol of gas at STP. (Molar volume = 22.4 dm^3/mol)|6 dm^3|89.6 dm^3|11.2 dm^3|5.6 dm^3|D|MEDIUM|tutor1|MANUAL
+Q900|CHEM|Find the relative formula mass of Na2CO3. (H = 1, C = 12, N = 14, O = 16, Na = 23, Mg = 24, S = 32, Cl = 35.5, K = 39, Ca = 40, Cu = 64)|212|105|122|106|D|MEDIUM|tutor1|MANUAL
+Q901|CHEM|How many molecules are in 0.5 mol of a gas? (Avogadro constant = 6.02 x 10^23 per mol)|3.01 x 10^23|6.02 x 10^23|12.04 x 10^23|3.01 x 10^22|A|MEDIUM|tutor1|MANUAL
+Q902|CHEM|What is the electron arrangement of an atom with proton number 15?|2.13|2.8.6|2.8.5.0|2.8.5|D|MEDIUM|tutor1|MANUAL
+Q903|CHEM|Find the volume of 1.25 mol of gas at STP. (Molar volume = 22.4 dm^3/mol)|56 dm^3|17.92 dm^3|28 dm^3|30 dm^3|C|MEDIUM|tutor1|MANUAL
+Q904|CHEM|Find the volume of 2 mol of gas at STP. (Molar volume = 22.4 dm^3/mol)|11.2 dm^3|48 dm^3|44.8 dm^3|89.6 dm^3|C|MEDIUM|tutor1|MANUAL
+Q905|CHEM|0.5 mol of solute is dissolved in water to make 0.5 dm^3 of solution. Find the concentration.|0 mol/dm^3|0.25 mol/dm^3|1 mol/dm^3|2 mol/dm^3|C|MEDIUM|tutor1|MANUAL
+Q906|CHEM|How many moles of solute are in 200 cm^3 of a 3 mol/dm^3 solution?|6 mol|0.6 mol|15 mol|600 mol|B|HARD|tutor1|MANUAL
+Q907|CHEM|How many moles are in 40 g of methane (CH4)? (Relative molecular mass = 16)|5 mol|2.5 mol|6.4 mol|640 mol|B|MEDIUM|tutor1|MANUAL
+Q908|CHEM|An atom has proton number 9 and nucleon number 19. How many neutrons does it have?|19|10|9|28|B|EASY|tutor1|MANUAL
+Q909|CHEM|Find the relative formula mass of NaCl. (H = 1, C = 12, N = 14, O = 16, Na = 23, Mg = 24, S = 32, Cl = 35.5, K = 39, Ca = 40, Cu = 64)|58.5|57.5|74.5|117|A|MEDIUM|tutor1|MANUAL
+Q910|CHEM|What is the electron arrangement of an atom with proton number 5?|2.4|1.4|2.3|2.3.1|C|MEDIUM|tutor1|MANUAL
+Q911|CHEM|How many moles are in 100 g of calcium carbonate (CaCO3)? (Relative molecular mass = 100)|100 mol|1 mol|10000 mol|2 mol|B|MEDIUM|tutor1|MANUAL
+Q912|CHEM|How many moles are in 36 g of water (H2O)? (Relative molecular mass = 18)|9 mol|4 mol|2 mol|648 mol|C|MEDIUM|tutor1|MANUAL
+Q913|CHEM|0.8 mol of solute is dissolved in water to make 0.5 dm^3 of solution. Find the concentration.|1.6 mol/dm^3|0.4 mol/dm^3|0.63 mol/dm^3|3.2 mol/dm^3|A|MEDIUM|tutor1|MANUAL
+Q914|CHEM|What is the electron arrangement of an atom with proton number 9?|2.7.1|2.8|2.7|1.8|C|MEDIUM|tutor1|MANUAL
+Q915|CHEM|How many molecules are in 3.5 mol of a gas? (Avogadro constant = 6.02 x 10^23 per mol)|21.07 x 10^22|1.72 x 10^23|42.14 x 10^23|21.07 x 10^23|D|MEDIUM|tutor1|MANUAL
+Q916|CHEM|Find the volume of 1 mol of gas at STP. (Molar volume = 22.4 dm^3/mol)|24.64 dm^3|44.8 dm^3|24 dm^3|22.4 dm^3|D|MEDIUM|tutor1|MANUAL
+Q917|CHEM|What is the electron arrangement of an atom with proton number 11?|2.8.1|2.8.2|2.8.1.0|2.9|A|MEDIUM|tutor1|MANUAL
+Q918|CHEM|Find the relative formula mass of C2H5OH. (H = 1, C = 12, N = 14, O = 16, Na = 23, Mg = 24, S = 32, Cl = 35.5, K = 39, Ca = 40, Cu = 64)|45|92|46|62|C|MEDIUM|tutor1|MANUAL
+Q919|CHEM|An atom has proton number 15 and nucleon number 31. How many neutrons does it have?|46|31|16|15|C|EASY|tutor1|MANUAL
+Q920|CHEM|Find the volume of 1.75 mol of gas at STP. (Molar volume = 22.4 dm^3/mol)|42 dm^3|78.4 dm^3|12.8 dm^3|39.2 dm^3|D|MEDIUM|tutor1|MANUAL
+Q921|CHEM|How many moles are in 66 g of carbon dioxide (CO2)? (Relative molecular mass = 44)|1.5 mol|2904 mol|3 mol|29.33 mol|A|MEDIUM|tutor1|MANUAL
+Q922|CHEM|How many moles of solute are in 100 cm^3 of a 4 mol/dm^3 solution?|4 mol|400 mol|40 mol|0.4 mol|D|HARD|tutor1|MANUAL
+Q923|CHEM|An atom has proton number 13 and nucleon number 27. How many neutrons does it have?|27|14|13|40|B|EASY|tutor1|MANUAL
+Q924|CHEM|How many molecules are in 2 mol of a gas? (Avogadro constant = 6.02 x 10^23 per mol)|12.04 x 10^23|3.01 x 10^23|12.04 x 10^22|24.08 x 10^23|A|MEDIUM|tutor1|MANUAL
+Q925|CHEM|An atom has proton number 8 and nucleon number 16. How many neutrons does it have?|16|9|24|8|D|EASY|tutor1|MANUAL
+Q926|CHEM|How many molecules are in 3 mol of a gas? (Avogadro constant = 6.02 x 10^23 per mol)|36.12 x 10^23|2.01 x 10^23|18.06 x 10^23|18.06 x 10^22|C|MEDIUM|tutor1|MANUAL
+Q927|CHEM|How many moles of solute are in 500 cm^3 of a 2 mol/dm^3 solution?|1 mol|10 mol|1000 mol|4 mol|A|HARD|tutor1|MANUAL
+Q928|CHEM|How many moles are in 120 g of sodium hydroxide (NaOH)? (Relative molecular mass = 40)|6 mol|3 mol|4800 mol|13.33 mol|B|MEDIUM|tutor1|MANUAL
+Q929|CHEM|How many moles are in 48 g of oxygen gas (O2)? (Relative molecular mass = 32)|1.5 mol|3 mol|21.33 mol|1536 mol|A|MEDIUM|tutor1|MANUAL
+Q930|CHEM|How many molecules are in 1.5 mol of a gas? (Avogadro constant = 6.02 x 10^23 per mol)|9.03 x 10^22|18.06 x 10^23|9.03 x 10^23|4.01 x 10^23|C|MEDIUM|tutor1|MANUAL
+Q931|CHEM|How many moles of solute are in 200 cm^3 of a 1 mol/dm^3 solution?|0.2 mol|200 mol|5 mol|2 mol|A|HARD|tutor1|MANUAL
+Q932|CHEM|How many moles of solute are in 200 cm^3 of a 2 mol/dm^3 solution?|10 mol|4 mol|400 mol|0.4 mol|D|HARD|tutor1|MANUAL
+Q933|CHEM|Find the relative formula mass of CuSO4. (H = 1, C = 12, N = 14, O = 16, Na = 23, Mg = 24, S = 32, Cl = 35.5, K = 39, Ca = 40, Cu = 64)|159|176|160|320|C|MEDIUM|tutor1|MANUAL
+Q934|CHEM|What is the electron arrangement of an atom with proton number 20?|2.8.8.2|2.8.10.0|2.18|2.8.8.3|A|MEDIUM|tutor1|MANUAL
+Q935|CHEM|How many moles are in 40 g of magnesium oxide (MgO)? (Relative molecular mass = 40)|40 mol|1 mol|2 mol|1600 mol|B|MEDIUM|tutor1|MANUAL
+Q936|CHEM|Find the relative formula mass of KOH. (H = 1, C = 12, N = 14, O = 16, Na = 23, Mg = 24, S = 32, Cl = 35.5, K = 39, Ca = 40, Cu = 64)|55|56|112|72|B|MEDIUM|tutor1|MANUAL
+Q937|CHEM|How many moles of solute are in 250 cm^3 of a 3 mol/dm^3 solution?|12 mol|750 mol|0.75 mol|7.5 mol|C|HARD|tutor1|MANUAL

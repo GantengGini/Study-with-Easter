@@ -1,0 +1,25 @@
+==============================================================
+ StudyBuddy - Student Progress Report
+ Generated: 2026-12-08 15:43
+==============================================================
+Student  : Easter Tan Chee Hin (easterchtan)
+Programme: Computer Science
+
+Average score by subject:
+  BM        Bahasa Melayu                  not attempted
+  BI        English                        not attempted
+  SEJ       Sejarah                        not attempted
+  MATH      Mathematics                     50.0% [#####-----] (2 quizzes)
+  MORAL     Pendidikan Moral               not attempted
+  ADDMATH   Additional Mathematics         not attempted
+  PHY       Physics                        not attempted
+  CHEM      Chemistry                      not attempted
+  BIO       Biology                        not attempted
+
+Overall average: 50.0%
+Feedback: Fair attempt. Try creating a study plan to focus on weak areas.
+
+Quiz history (2 attempts):
+  A0001  2026-12-08 14:11 MATH       1/1  (100.0%)
+  A0002  2026-12-08 15:14 MATH       0/2  (  0.0%)
+

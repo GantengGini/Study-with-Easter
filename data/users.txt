@@ -1,0 +1,7 @@
+ADMIN|admin|16de706de69488b9|System Administrator|-
+TUTOR|tutor1|16de706de69488b9|Dr. Aisha Rahman|Computer Science
+STUDENT|easterchtan|16de706de69488b9|Easter Tan Chee Hin|Computer Science
+STUDENT|badrul|c4ef9bcec339669a|badrul|fop
+STUDENT|yanhe|dabd9b99d01d4de2|Chin Yan He|E.Engineering
+STUDENT|Hayley|16de8374bfeeb6d1|Hayley Ng|BFIN
+STUDENT|Arraz|dabd9b9a25a92096|Muhammad Arraz Ammar|Economics

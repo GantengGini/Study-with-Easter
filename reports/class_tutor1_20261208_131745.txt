@@ -1,0 +1,26 @@
+==============================================================
+ StudyBuddy - Class Results Report
+ Generated: 2026-12-08 13:17
+==============================================================
+Tutor: Dr. Aisha Rahman (tutor1)
+
+JAVA101 - Java Programming Basics (8 questions)
+  2026-12-07 15:04 Ali Hassan              4/5  ( 80.0%)
+  2026-12-07 15:04 Mei Ling Tan            5/5  (100.0%)
+  2026-12-07 15:04 Ali Hassan              1/4  ( 25.0%)
+  2026-12-07 17:31 Easter Tan Chee Hin     1/3  ( 33.3%)
+  2026-12-07 19:22 Chin Yan He             1/2  ( 50.0%)
+  2026-12-08 13:13 Easter Tan Chee Hin     1/1  (100.0%)
+  2026-12-08 13:13 Easter Tan Chee Hin     0/1  (  0.0%)
+  Attempts: 7 | Average: 55.5% | Highest: 100.0% | Lowest: 0.0%
+
+MATH101 - Discrete Mathematics (5 questions)
+  2026-12-07 15:04 Ali Hassan              2/4  ( 50.0%)
+  2026-12-07 17:56 Easter Tan Chee Hin     1/3  ( 33.3%)
+  Attempts: 2 | Average: 41.7% | Highest: 50.0% | Lowest: 33.3%
+
+ENG101 - Academic English (3 questions)
+  2026-12-07 15:04 Mei Ling Tan            2/3  ( 66.7%)
+  2026-12-07 17:58 Easter Tan Chee Hin     3/3  (100.0%)
+  Attempts: 2 | Average: 83.3% | Highest: 100.0% | Lowest: 66.7%
+

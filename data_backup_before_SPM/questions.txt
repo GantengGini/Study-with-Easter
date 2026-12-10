@@ -1,0 +1,16 @@
+Q001|JAVA101|Which data type stores a whole number in Java?|double|int|String|boolean|B|EASY|tutor1|MANUAL
+Q002|JAVA101|What is the index of the first element of a Java array?|1|-1|0|It depends|C|EASY|tutor1|MANUAL
+Q003|JAVA101|Which loop always runs its body at least once?|for|while|do-while|for-each|C|EASY|tutor1|MANUAL
+Q004|JAVA101|What does 7 / 2 evaluate to when both are int?|3.5|3|4|3.0|B|MEDIUM|tutor1|MANUAL
+Q005|JAVA101|Which keyword creates a subclass of a class?|implements|extends|inherits|super|B|EASY|tutor1|MANUAL
+Q006|JAVA101|Which Scanner method reads a whole line of text?|next()|nextInt()|nextLine()|readLine()|C|EASY|tutor1|MANUAL
+Q007|JAVA101|What is printed by System.out.println("5" + 3 + 2)?|10|532|55|Compile error|B|MEDIUM|tutor1|MANUAL
+Q008|JAVA101|An abstract class in Java...|can be instantiated with new|cannot have constructors|cannot be instantiated directly|cannot have methods with a body|C|MEDIUM|tutor1|MANUAL
+Q009|MATH101|What is the binary form of the decimal number 10?|1010|1100|1001|0110|A|EASY|tutor1|MANUAL
+Q010|MATH101|If p is true and q is false, what is p AND q?|true|false|unknown|both|B|EASY|tutor1|MANUAL
+Q011|MATH101|How many subsets does a set with 3 elements have?|3|6|8|9|C|MEDIUM|tutor1|MANUAL
+Q012|MATH101|What is 5! (5 factorial)?|25|60|100|120|D|EASY|tutor1|MANUAL
+Q013|MATH101|Which is the contrapositive of 'if p then q'?|if q then p|if not p then not q|if not q then not p|p and not q|C|HARD|tutor1|MANUAL
+Q014|ENG101|Choose the correct sentence.|She don't like coffee.|She doesn't likes coffee.|She doesn't like coffee.|She not like coffee.|C|EASY|tutor1|MANUAL
+Q015|ENG101|Which word is a synonym of 'analyse'?|ignore|examine|create|forget|B|EASY|tutor1|MANUAL
+Q016|ENG101|Which part of an essay states the main argument?|Thesis statement|Reference list|Title page|Appendix|A|MEDIUM|tutor1|MANUAL

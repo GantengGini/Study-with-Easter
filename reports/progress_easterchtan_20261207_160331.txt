@@ -1,0 +1,16 @@
+==============================================================
+ StudyBuddy - Student Progress Report
+ Generated: 2026-12-07 16:03
+==============================================================
+Student  : Easter Tan Chee Hin (easterchtan)
+Programme: Computer Science
+
+Average score by subject:
+  JAVA101   Java Programming Basics        not attempted
+  MATH101   Discrete Mathematics           not attempted
+  ENG101    Academic English               not attempted
+
+Overall average: no quizzes yet
+
+Quiz history (0 attempts):
+

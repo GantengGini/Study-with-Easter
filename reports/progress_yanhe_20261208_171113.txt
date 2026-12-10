@@ -1,0 +1,25 @@
+==============================================================
+ StudywithEaster - Student Progress Report
+ Generated: 2026-12-08 17:11
+==============================================================
+Student  : Chin Yan He (yanhe)
+Programme: E.Engineering
+
+Average score by subject:
+  BM        Bahasa Melayu                  not attempted
+  BI        English                        not attempted
+  SEJ       Sejarah                         50.0% [#####-----] (2 quizzes)
+  MATH      Mathematics                    not attempted
+  MORAL     Pendidikan Moral               not attempted
+  ADDMATH   Additional Mathematics         not attempted
+  PHY       Physics                        not attempted
+  CHEM      Chemistry                      not attempted
+  BIO       Biology                        not attempted
+
+Overall average: 50.0%
+Feedback: Fair attempt. Try creating a study plan to focus on weak areas.
+
+Quiz history (2 attempts):
+  A0003  2026-12-08 17:02 SEJ        1/1  (100.0%)
+  A0004  2026-12-08 17:03 SEJ        0/1  (  0.0%)
+

@@ -1,0 +1,26 @@
+==============================================================
+ StudywithEaster - System Summary Report
+ Generated: 2026-12-08 16:12
+==============================================================
+Users      : 6 (students 4, tutors 1, admins 1)
+Subjects   : 9
+Questions  : 937
+Quizzes    : 2
+Study plans: 0
+
+AI-generated questions in bank: 0
+
+Questions and quizzes per subject:
+  BM        Bahasa Melayu                  questions: 102  quizzes:   0
+  BI        English                        questions: 104  quizzes:   0
+  SEJ       Sejarah                        questions: 106  quizzes:   0
+  MATH      Mathematics                    questions: 105  quizzes:   2
+  MORAL     Pendidikan Moral               questions: 103  quizzes:   0
+  ADDMATH   Additional Mathematics         questions: 105  quizzes:   0
+  PHY       Physics                        questions: 105  quizzes:   0
+  CHEM      Chemistry                      questions: 105  quizzes:   0
+  BIO       Biology                        questions: 102  quizzes:   0
+
+===== LEADERBOARD (overall average) =====
+ 1. Easter Tan Chee Hin     50.0%  (2 quizzes)
+

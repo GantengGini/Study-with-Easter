@@ -1,0 +1,3 @@
+JAVA101|Java Programming Basics|Variables, data types, selection, loops, methods, arrays and classes in Java|tutor1
+MATH101|Discrete Mathematics|Logic, sets, functions, counting and number bases|tutor1
+ENG101|Academic English|Grammar, academic vocabulary and essay writing|tutor1

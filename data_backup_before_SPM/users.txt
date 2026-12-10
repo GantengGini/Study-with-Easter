@@ -1,0 +1,7 @@
+ADMIN|admin|21c51da4732f2842|System Administrator|-
+TUTOR|tutor1|21c51e21b877b6fb|Dr. Aisha Rahman|Computer Science
+STUDENT|student1|c4f603c7001f3e16|Ali Hassan|Computer Science
+STUDENT|student2|c4f603c7001f3e16|Mei Ling Tan|Software Engineering
+STUDENT|easterchtan|16de706de69488b9|Easter Tan Chee Hin|Computer Science
+STUDENT|badrul|c4ef9bcec339669a|badrul|fop
+STUDENT|yanhe|dabd9b99d01d4de2|Chin Yan He|E.Engineering

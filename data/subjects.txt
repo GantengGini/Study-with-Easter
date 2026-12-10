@@ -1,0 +1,9 @@
+BM|Bahasa Melayu|Tatabahasa, peribahasa, simpulan bahasa dan penulisan karangan SPM|tutor1
+BI|English|SPM English grammar, vocabulary, reported speech and writing|tutor1
+SEJ|Sejarah|Sejarah Tingkatan 4 dan 5: kemerdekaan, pembentukan Malaysia dan Perlembagaan|tutor1
+MATH|Mathematics|SPM Mathematics: algebra, number bases, statistics, probability and graphs|tutor1
+MORAL|Pendidikan Moral|Nilai murni, tanggungjawab, perpaduan dan Rukun Negara|tutor1
+ADDMATH|Additional Mathematics|Functions, quadratics, indices and logarithms, progressions, calculus|tutor1
+PHY|Physics|Forces and motion, pressure, heat, waves, electricity and radioactivity|tutor1
+CHEM|Chemistry|Atomic structure, Periodic Table, chemical bonds, mole concept, acids and redox|tutor1
+BIO|Biology|Cell biology, nutrition, transport, coordination and inheritance|tutor1
